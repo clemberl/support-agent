@@ -1,4 +1,5 @@
 import os
+import tomllib
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -7,8 +8,13 @@ from openai import OpenAI
 from answer import Answer
 
 load_dotenv()  # Charge les variables d'environnement depuis le fichier .env
-base_url = "https://api.anthropic.com/v1/"
-api_key = os.environ["ANTHROPIC_API_KEY"]
+
+config = tomllib.load(Path("config.toml").open("rb"))
+nom_section = config["llm"]
+model = config[nom_section]["model"]
+base_url = config[nom_section]["base_url"].format(**os.environ)
+api_key = os.environ[config[nom_section]["api_key"]]
+#print(base_url)
 
 # [Claude 25/11] Le dossier des fiches est écrit une seule fois ici, au lieu de Path("kb") répété dans trois fonctions.
 DOSSIER_KB = Path("kb")
@@ -83,7 +89,7 @@ def repondre(question):
     {"role": "user", "content": question}
     ]
 
-    reponse = client.chat.completions.create(model="claude-haiku-5-5", messages=messages)
+    reponse = client.chat.completions.create(model=model, messages=messages)
 
     texte = reponse.choices[0].message.content
 

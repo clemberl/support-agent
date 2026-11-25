@@ -1,0 +1,33 @@
+# Anthropic
+
+llm = "Haiku"
+
+[Haiku]
+model="claude-haiku-5-5"
+base_url = "https://api.anthropic.com/v1/"
+api_key = "ANTHROPIC_API_KEY"
+
+[Sonnet]
+model="claude-sonnet-5-5"
+base_url = "https://api.anthropic.com/v1/"
+api_key = "ANTHROPIC_API_KEY"
+
+[Opus]
+model="claude-opus-5-5"
+base_url = "https://api.anthropic.com/v1/"
+api_key = "ANTHROPIC_API_KEY"
+
+[Mistral]
+model="mistralai/Mistral-Small-4-119B-2603"
+base_url = "https://api.infomaniak.com/2/ai/{INFOMANIAK_PRODUCT_ID}/openai/v1"
+api_key = "INFOMANIAK_API_TOKEN"
+
+[Apertus] # Version Bêta
+model="swiss-ai/Apertus-v1.5-70B"
+base_url = "https://api.infomaniak.com/2/ai/{INFOMANIAK_PRODUCT_ID}/openai/v1"
+api_key = "INFOMANIAK_API_TOKEN"
+
+[Qwen]
+model="Qwen/Qwen3.8-27B-FP8"
+base_url = "https://api.infomaniak.com/2/ai/{INFOMANIAK_PRODUCT_ID}/openai/v1"
+api_key = "INFOMANIAK_API_TOKEN"
