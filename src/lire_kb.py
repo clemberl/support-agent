@@ -1,8 +1,9 @@
 # Lit les fiches du dossier kb/ et affiche le titre et la source de chacune.
 # À lancer depuis la racine du dépôt, car le chemin "kb" est relatif.
 
-# Path est une classe du module pathlib (bibliothèque standard de Python).
+# Path est une classe du module pathlib (de la bibliothèque standard de Python).
 from pathlib import Path
+
 from answer import Answer
 
 # dossier est un objet Path qui contient l'adresse "kb".
