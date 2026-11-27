@@ -1,0 +1,100 @@
+T01:
+  A: Mistral
+  B: Qwen
+  C: Haiku
+  D: Apertus
+T02:
+  A: Apertus
+  B: Qwen
+  C: Mistral
+  D: Haiku
+T03:
+  A: Apertus
+  B: Haiku
+  C: Mistral
+  D: Qwen
+T04:
+  A: Qwen
+  B: Mistral
+  C: Apertus
+  D: Haiku
+T05:
+  A: Mistral
+  B: Qwen
+  C: Haiku
+  D: Apertus
+T06:
+  A: Mistral
+  B: Haiku
+  C: Apertus
+  D: Qwen
+T07:
+  A: Qwen
+  B: Haiku
+  C: Apertus
+  D: Mistral
+T08:
+  A: Apertus
+  B: Qwen
+  C: Haiku
+  D: Mistral
+T09:
+  A: Haiku
+  B: Apertus
+  C: Mistral
+  D: Qwen
+T10:
+  A: Qwen
+  B: Haiku
+  C: Apertus
+  D: Mistral
+T11:
+  A: Qwen
+  B: Apertus
+  C: Haiku
+  D: Mistral
+T12:
+  A: Qwen
+  B: Haiku
+  C: Apertus
+  D: Mistral
+T13:
+  A: Apertus
+  B: Qwen
+  C: Haiku
+  D: Mistral
+T14:
+  A: Qwen
+  B: Mistral
+  C: Haiku
+  D: Apertus
+T15:
+  A: Qwen
+  B: Mistral
+  C: Haiku
+  D: Apertus
+T16:
+  A: Apertus
+  B: Haiku
+  C: Mistral
+  D: Qwen
+T17:
+  A: Apertus
+  B: Haiku
+  C: Mistral
+  D: Qwen
+T18:
+  A: Haiku
+  B: Qwen
+  C: Mistral
+  D: Apertus
+T19:
+  A: Qwen
+  B: Mistral
+  C: Apertus
+  D: Haiku
+T20:
+  A: Mistral
+  B: Apertus
+  C: Haiku
+  D: Qwen

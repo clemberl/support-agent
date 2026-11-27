@@ -27,5 +27,5 @@ for fichier in fichiers:
             titre = ligne.removeprefix("titre:").strip()
         elif ligne.startswith("source:"):
             source = ligne.removeprefix("source:").strip()
-    answer = Answer(titre, [source])
+    answer = Answer(titre, [source],0,0)
     print(answer.texte, answer.sources)

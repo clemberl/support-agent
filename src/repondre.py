@@ -11,17 +11,9 @@ load_dotenv()  # Charge les variables d'environnement depuis le fichier .env
 
 config = tomllib.load(Path("config.toml").open("rb"))
 nom_section = config["llm"]
-model = config[nom_section]["model"]
-base_url = config[nom_section]["base_url"].format(**os.environ)
-api_key = os.environ[config[nom_section]["api_key"]]
-#print(base_url)
 
 # [Claude 25/11] Le dossier des fiches est écrit une seule fois ici, au lieu de Path("kb") répété dans trois fonctions.
 DOSSIER_KB = Path("kb")
-
-# [Claude 25/11] Pas d'espaces autour du "=" pour un argument nommé (PEP 8, le guide de style de Python).
-client = OpenAI(api_key=api_key, base_url=base_url)
-
 
 # [Claude 25/11] Deux lignes vides entre deux fonctions (PEP 8).
 def charger_base(dossier):
@@ -78,7 +70,15 @@ def trouver_sources(texte, ids):
 #print(trouver_sources("D'après KB-04 et KB-10, il faut faire ça.", lister_ids(Path("kb"))))
 
 
-def repondre(question):
+def repondre(question, llm=nom_section):
+
+    model = config[llm]["model"]
+    base_url = config[llm]["base_url"].format(**os.environ)
+    api_key = os.environ[config[llm]["api_key"]]
+
+
+    # [Claude 25/11] Pas d'espaces autour du "=" pour un argument nommé (PEP 8, le guide de style de Python).
+    client = OpenAI(api_key=api_key, base_url=base_url)    
 
     fiches = charger_base(DOSSIER_KB)
 
@@ -91,13 +91,15 @@ def repondre(question):
 
     reponse = client.chat.completions.create(model=model, messages=messages)
 
+    usage = reponse.usage
+
     texte = reponse.choices[0].message.content
 
     # [Claude 25/11] lister_ids relit les 10 fiches à chaque question, comme charger_base.
     # Sans conséquence avec 10 fiches ; à revoir (lire une seule fois) si la base grandit.
     sources = trouver_sources(texte, lister_ids(DOSSIER_KB))
 
-    answer = Answer(texte, sources)
+    answer = Answer(texte, sources, usage.prompt_tokens, usage.completion_tokens)
 
     return answer
 
