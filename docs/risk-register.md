@@ -212,8 +212,9 @@ Les parades « Corriger », « Détecter » et « Limiter les dégâts » sont p
 ### R16 - Bibliothèque qui casse ou est compromise · P Moyenne · I Moyen · 4
 
 - **En clair :** l'agent dépend de bibliothèques externes. Une nouvelle version peut casser l'agent, ou un paquet piégé peut s'installer sans qu'on le voie.
-- **Preuve :** aucune version figée (pas de `requirements.txt`) ; LangChain ajoute `langchain-openai` et `langchain-core`, qui requiert lui-même 11 bibliothèques.
-- **Corriger :** versions figées dans `requirements.txt` ; mises à jour volontaires, une à la fois.
+- **Preuve :** LangChain ajoute `langchain-openai` et `langchain-core`, qui requiert lui-même 11 bibliothèques.
+- **Ce qui protège déjà :** versions figées dans `requirements.txt` (28/11).
+- **Corriger :** mises à jour volontaires, une à la fois.
 - **Détecter :** banc repassé après chaque mise à jour de bibliothèque.
 - **Limiter les dégâts :** retour possible à la version figée précédente.
 
