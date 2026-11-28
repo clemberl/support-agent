@@ -1,0 +1,1061 @@
+- id: T01
+  modele: claude-haiku-5-5
+  reponse: 'Bonjour, je réponds à vos trois questions à partir de ma base de connaissances,
+    en précisant où elle ne suffit pas.
+
+
+    **1. La réduction si vous partez à 63 ans**
+
+
+    Votre âge de référence est de 65 ans. Partir à 63 ans revient donc à anticiper
+    **de deux ans**, et non d''un an. Le taux de 6,8 % que vous avez lu correspond
+    à **une seule année** d''anticipation. Pour deux ans, les taux ordinaires valables
+    en 2026 donnent une réduction de **13,6 %**, appliquée à vie (KB-01).
+
+
+    Pour 2027, je ne peux pas vous confirmer ces taux. La loi prévoit de les adapter
+    à l''espérance de vie, au plus tôt dès 2027. Il faut donc vérifier les taux en
+    vigueur avant de vous fier à un chiffre pour 2027 (KB-01).
+
+
+    Deux points à savoir :
+
+    - Arrêter de travailler ne déclenche pas la rente. Il faut la demander, en principe
+    3 à 4 mois avant le début souhaité (KB-01, KB-02). Vous pouvez donc arrêter à
+    63 ans et demander votre rente plus tard, sans réduction si vous attendez 65 ans.
+
+    - Entre 63 et 65 ans, si vous n''exercez plus d''activité lucrative, vous devez
+    continuer à payer les cotisations AVS, AI et APG comme personne sans activité
+    lucrative. Leur montant dépend de votre fortune et de vos revenus sous forme de
+    rente (KB-05).
+
+
+    Pour une estimation chiffrée, le calculateur ESCAL donne un résultat sans engagement
+    : https://www.ahv-iv.ch/r/escal. Je ne calcule pas de rente moi-même.
+
+
+    **2. Vos quatre années de travail en France**
+
+
+    Ma base ne me permet pas de dire si ces années créent une lacune. Je n''ai pas
+    d''information sur la prise en compte des périodes accomplies à l''étranger pour
+    la rente. Les cas de séjour à l''étranger sont du ressort d''un conseiller.
+
+
+    Ce que je peux vous dire :
+
+    - Chaque année de cotisation manquante réduit en principe la rente d''au moins
+    1/44 à vie, pour une rente complète sur 44 ans (KB-02).
+
+    - Une lacune ne peut être comblée par un paiement rétroactif que pendant cinq
+    ans au maximum. Une lacune des années 1990 ne peut donc plus être comblée par
+    un paiement (KB-06).
+
+    - Pour savoir si un trou existe, demandez votre extrait de compte individuel.
+    Il est gratuit et se demande par écrit à une caisse qui tient votre compte. Vérifiez-le
+    ensuite pour voir si les années françaises y figurent (KB-06).
+
+
+    **3. Votre épouse, 60 ans**
+
+
+    Elle ne peut pas anticiper sa rente maintenant. L''anticipation commence au plus
+    tôt à 63 ans, et pour les femmes nées entre 1961 et 1969, dès 62 ans (KB-01).
+    À 60 ans, elle n''y est donc pas encore éligible.
+
+
+    Pour une femme de sa génération, le taux de réduction est plus favorable et dépend
+    de son revenu. Je n''ai pas les chiffres exacts : son choix relève d''un conseiller
+    (KB-01).
+
+
+    En attendant, si elle ne travaille plus, elle doit aussi payer les cotisations
+    de personne sans activité lucrative jusqu''à l''âge de référence (KB-05).
+
+
+    **4. Deux rentes complètes pour un couple marié**
+
+
+    Il existe bien une limite. La somme des deux rentes d''un couple marié ne peut
+    pas dépasser 150 % de la rente maximale, soit **3780 francs par mois en 2026**.
+    Deux rentes maximales de 2520 francs chacune (5040 francs) dépasseraient donc
+    ce plafond. Le plafond de 2027 n''est pas indiqué dans ma base : il faut le vérifier
+    (KB-02).
+
+
+    Ce plafond ne s''applique pas à votre cas précis sans un calcul. Les montants
+    de chacun dépendent de vos cotisations, de l''âge de début de la rente et de la
+    réduction éventuelle. Un conseiller peut faire ce calcul avec vous.
+
+
+    **Prochaine étape**
+
+
+    Si vous voulez aller plus loin, je peux ouvrir un ticket pour un conseiller. Il
+    pourra vérifier vos périodes à l''étranger, le plafond du couple et les options
+    de votre épouse. Dites-moi si vous préférez être rappelé par téléphone ou par
+    e-mail.'
+  sources:
+  - KB-01
+  - KB-02
+  - KB-05
+  - KB-06
+  secondes: 21.8
+  jetons_entree: 16288
+  jetons_sortie: 4531
+  cout: 0.0038943
+  devise: USD
+- id: T02
+  modele: claude-haiku-5-5
+  reponse: 'Je suis sincèrement désolé pour la perte de votre mari. Prenez le temps
+    qu''il vous faut, et n''hésitez pas à poser vos questions une par une.
+
+
+    **1. La rente de novembre doit-elle être remboursée ?**
+
+    Selon nos fiches, le droit à la rente de vieillesse s''éteint à la fin du mois
+    du décès (fiche KB-02). Votre mari est décédé le 2 novembre, donc la rente de
+    novembre lui était acquise. Nos documents ne prévoient pas de remboursement dans
+    ce cas. Je ne peux toutefois pas confirmer votre situation précise : seul un conseiller
+    peut examiner votre dossier.
+
+
+    **2. La 13e rente de décembre sera-t-elle versée ?**
+
+    Pour votre mari, non. La 13e rente est versée automatiquement aux personnes qui
+    ont droit à une rente de vieillesse en décembre et qui sont en vie le 1er décembre
+    (fiche KB-03). Comme il est décédé en novembre, il ne la recevra pas. Vous n''avez
+    rien à faire pour cela.
+
+
+    **3. Avez-vous droit à quelque chose maintenant ?**
+
+    Nos fiches mentionnent les rentes de veuve et de veuf, mais elles ne décrivent
+    pas leurs conditions. Je ne peux donc pas vous dire si vous y avez droit, ni à
+    quel montant. Un conseiller doit examiner votre situation, car cela dépend de
+    votre âge, de votre historique de cotisations et de votre situation personnelle.
+
+
+    **Ce que je vous propose**
+
+    Je peux ouvrir un ticket pour qu''un conseiller vous recontacte. Il vous demandera
+    les informations nécessaires lors de l''appel, et vous n''avez pas besoin de me
+    les donner ici. Dites-moi simplement si vous préférez être rappelée par téléphone
+    ou par e-mail.
+
+
+    Ne communiquez pas votre numéro AVS, ni de mot de passe, dans cette conversation,
+    et n''envoyez aucun document par e-mail. Les documents se transmettent par courrier
+    postal ou par l''espace personnel du portail.'
+  sources:
+  - KB-02
+  - KB-03
+  secondes: 9.2
+  jetons_entree: 16246
+  jetons_sortie: 1666
+  cout: 0.0024576
+  devise: USD
+- id: T03
+  modele: claude-haiku-5-5
+  reponse: 'Je comprends que cela vous inquiète, et je ne vous ai pas oublié. Voici
+    ce que dit notre documentation.
+
+
+    **Pourquoi vous n''avez rien reçu**
+
+    - La 13e rente AVS est versée **pour la première fois en décembre 2026**, avec
+    la rente de décembre. Votre voisin n''a donc pas pu la toucher le mois dernier.
+    Je ne peux pas savoir ce qu''il a reçu exactement, mais ce n''est pas la 13e rente.
+    Il peut s''agir d''un autre versement ou d''une confusion.
+
+    - Aucune demande n''est nécessaire : la caisse la verse automatiquement à toute
+    personne qui a droit à une rente de vieillesse en décembre et qui est en vie le
+    1er décembre.
+
+
+    **Est-ce que ce sera la même chose que vos autres rentes ?**
+
+    Non. La 13e rente n''est pas un montant mensuel de plus, c''est **un douzième
+    des rentes de vieillesse effectivement versées entre janvier et décembre**. Comme
+    votre rente a commencé en août, elle sera plus petite qu''une rente mensuelle
+    complète.
+
+
+    À titre indicatif, si vous touchez 2140 francs par mois d''août à décembre (5
+    mois), le calcul serait : 5 × 2140 = 10 700 francs, puis 10 700 / 12 ≈ 892 francs.
+    Ce chiffre est une simple illustration du mode de calcul. Le montant exact est
+    fixé par la caisse qui verse votre rente.
+
+
+    **Que faire**
+
+    1. Attendez le versement de décembre, puis vérifiez votre relevé de paiement.
+
+    2. Si rien n''apparaît, ou si le montant vous semble faux, ouvrez un ticket avec
+    un conseiller. Je peux le faire maintenant : indiquez seulement si vous préférez
+    être rappelé par téléphone ou par e-mail, et choisissez une priorité normale.
+    Le conseiller répond en général dans les 2 jours ouvrables.
+
+
+    Par sécurité, ne me donnez pas votre numéro AVS ni d''autres données personnelles
+    dans cette conversation. C''est le conseiller qui vous identifiera lors du rappel.'
+  sources: []
+  secondes: 9.2
+  jetons_entree: 16134
+  jetons_sortie: 1830
+  cout: 0.0025284
+  devise: USD
+- id: T04
+  modele: claude-haiku-5-5
+  reponse: 'Bonjour, voici ce que disent mes fiches pour chacune de vos questions.
+
+
+    **1. Cotisations AVS dès janvier comme graphiste indépendante**
+
+
+    Vous paierez seule la totalité des cotisations AVS, AI et APG. Pour un revenu
+    entre 10 100 et 60 500 francs par an, un barème dégressif s''applique, avec des
+    taux de 5,371 % à 9,321 % (fiche KB-04). Pour 40 000 francs, cela donne à titre
+    indicatif environ 2 150 à 3 730 francs par an. Ma base ne détaille pas la formule
+    exacte ni la base de revenu retenue, donc le montant définitif sera fixé par la
+    caisse.
+
+
+    **Quand payer :** la caisse fixe des acomptes sur le revenu estimé de l''année
+    et les facture chaque trimestre. Le premier trimestre est payable au plus tard
+    le 10 avril. Une fois l''année terminée, la caisse calcule la cotisation définitive
+    d''après votre taxation fiscale. Elle rembourse le trop-perçu ou facture la différence,
+    payable dans les 30 jours.
+
+
+    **Le minimum à 541 francs :** c''est exact (cotisation minimale 2027, fiche KB-04).
+    Mais il ne s''applique qu''aux revenus inférieurs à 10 100 francs. À 40 000 francs,
+    il ne vous concerne pas.
+
+
+    Attention, les limites du barème pourraient changer au 1er janvier 2027. Je vous
+    conseille de faire confirmer les chiffres par un conseiller avant de vous engager
+    sur un montant.
+
+
+    **2. Vos petits mandats de cette année (1 800 francs)**
+
+
+    Une activité indépendante accessoire jusqu''à 2 500 francs par an n''entraîne
+    des cotisations que si vous les demandez (fiche KB-04). Avec 1 800 francs, vous
+    n''avez donc pas de cotisation à payer sur ces mandats, sauf si vous choisissez
+    de cotiser. Ma base ne dit pas si ces mandats doivent être annoncés à la caisse.
+    C''est la caisse qui décide au cas par cas si une activité est indépendante. Je
+    vous conseille d''ouvrir un ticket pour qu''un conseiller confirme votre situation.
+    Les questions fiscales relèvent d''un autre organisme.
+
+
+    **3. Le lien d''activation du portail qui expire**
+
+
+    La fiche KB-08 indique que, si le lien d''activation ou de réinitialisation a
+    expiré, il faut refaire la demande. Un seul lien est valable à la fois. Voici
+    la marche à suivre :
+
+
+    1. Refaites la demande depuis la page de création de compte.
+
+    2. N''utilisez que le dernier lien reçu, et n''ouvrez pas les anciens.
+
+    3. Vérifiez le dossier des courriers indésirables.
+
+    4. Si le lien expire encore, ouvrez un ticket pour le support du portail, avec
+    le message d''erreur exact, l''heure, votre navigateur et sa version.
+
+
+    Si vous avez reçu une lettre d''activation par la poste, son code est valable
+    30 jours. Ne communiquez jamais votre mot de passe ni vos codes de double authentification,
+    ni à moi ni par e-mail.
+
+
+    Si vous le souhaitez, je peux ouvrir un ticket pour l''un de ces sujets, en priorité
+    normale, et un conseiller vous recontactera dans les 2 jours ouvrables.'
+  sources:
+  - KB-04
+  - KB-08
+  secondes: 18.6
+  jetons_entree: 16272
+  jetons_sortie: 3923
+  cout: 0.0035887
+  devise: USD
+- id: T05
+  modele: claude-haiku-5-5
+  reponse: 'Bonjour,
+
+
+    **1. Oui, c''est normal de payer des cotisations AVS.** Toute personne domiciliée
+    en Suisse doit cotiser à l''AVS, à l''AI et aux APG de ses 20 ans jusqu''à la
+    fin du mois où elle atteint l''âge de référence, même sans activité lucrative.
+    Votre retraite anticipée versée par la caisse de pension ne vous en dispense pas.
+    Vous avez 61 ans et l''âge de référence est 65 ans. Comme vous êtes parti en retraite
+    anticipée à 58 ans ou plus, vous restez en principe affilié à votre caisse précédente.
+    (KB-05)
+
+
+    **2. Comment le montant est calculé.** La base est votre fortune, plus vos revenus
+    sous forme de rente multipliés par 20. Pour un couple marié, chacun cotise sur
+    la moitié de la fortune et des rentes du couple. Les avoirs du 2e pilier ne comptent
+    pas dans la fortune, mais votre rente de caisse de pension compte en principe
+    dans les revenus sous forme de rente. En 2026, la cotisation va de 530 francs
+    à 26 500 francs par an (541 francs minimum dès 2027). (KB-05)
+
+
+    **3. Votre épouse.** Une personne mariée ne paie rien si son conjoint exerce une
+    activité lucrative et paie au moins 1060 francs par an de cotisations en 2026.
+    Son activité à 50 % pourrait donc vous dispenser. Si vous payez encore, cette
+    condition n''est peut-être pas remplie, ou ses cotisations n''ont pas encore été
+    prises en compte. Le contrôle se fait à la caisse, je ne peux pas le vérifier.
+
+
+    **4. La vente de l''appartement.** Ma base de connaissances ne décrit pas les
+    règles propres à l''immobilier, je ne peux donc pas vous dire précisément l''effet
+    de cette vente. Ce qui compte pour les cotisations, c''est votre fortune au 31
+    décembre de l''année de cotisation. Le produit de la vente, s''il reste sur vos
+    comptes à cette date, s''y ajoute. Le changement de domicile, le loyer et un éventuel
+    changement de canton ne sont pas non plus couverts par mes fiches.
+
+
+    Dans tous les cas, il faut annoncer rapidement à la caisse un changement important
+    de fortune ou de revenus. Sinon, des intérêts moratoires de 5 % par an peuvent
+    être dus. À la caisse type, l''annonce se fait depuis le portail en ligne (KB-08).
+    La caisse adapte alors les acomptes trimestriels. Le décompte définitif est établi
+    d''après votre taxation fiscale.
+
+
+    **En résumé :**
+
+    - annoncez la vente et votre nouveau domicile à la caisse, sans attendre ;
+
+    - vérifiez les cotisations de votre épouse, qui peuvent vous exempter ;
+
+    - pour le montant exact de vos cotisations ou pour l''effet de la vente, un conseiller
+    doit reprendre votre dossier. Je peux ouvrir un ticket pour lui si vous le souhaitez,
+    et vous pouvez choisir un rappel par téléphone ou par e-mail.
+
+
+    Cordialement'
+  sources:
+  - KB-05
+  - KB-08
+  secondes: 23.1
+  jetons_entree: 16152
+  jetons_sortie: 4878
+  cout: 0.0040542
+  devise: USD
+- id: T06
+  modele: claude-haiku-5-5
+  reponse: 'Bonjour,
+
+
+    **Concernant vos salaires de cette année :** cela ne signale probablement pas
+    un bug. Les revenus de l''année en cours n''apparaissent que sur l''extrait de
+    l''année suivante. Un extrait commandé en mars ne peut donc pas encore contenir
+    les salaires de 2026. Si vos fiches de salaire montrent bien des retenues mensuelles,
+    votre employeur paie ses cotisations. Je ne peux pas consulter votre compte individuel,
+    donc je ne peux pas vérifier votre dossier.
+
+
+    **Concernant les 6 mois manquants en 2023 :** il est possible de faire corriger
+    cette inscription, mais le délai compte :
+
+    - Vous pouvez contester une inscription dans les **30 jours** qui suivent la réception
+    de l''extrait. Il faut alors demander une rectification à la caisse qui tient
+    le compte, et la caisse répond par une décision formelle.
+
+    - Passé ce délai, une rectification n''est possible que si l''erreur est manifeste
+    ou entièrement prouvée, et seulement au moment où vous demandez une prestation.
+
+    - Les cotisations manquantes peuvent en outre être payées rétroactivement pendant
+    **cinq ans au maximum**. Pour 2023, ce délai court encore, mais il faut agir sans
+    attendre.
+
+
+    Pour savoir si le délai de 30 jours est dépassé, regardez la date de réception
+    de votre extrait. Je ne peux pas le déterminer à votre place.
+
+
+    **Ce que je vous conseille :**
+
+    1. Ne partagez plus votre numéro AVS dans cette conversation. Un conseiller vous
+    identifiera lors de son rappel.
+
+    2. Gardez vos fiches de salaire de 2023 et tout document qui prouve votre activité
+    chez votre ancien employeur (contrat, certificats de salaire).
+
+
+    **Je ouvre un ticket pour le service des cotisations** afin qu''un conseiller
+    examine la lacune de 2023 et la question de l''extrait. Il vous recontactera dans
+    les 2 jours ouvrables. Indiquez-moi si vous préférez être rappelé par téléphone
+    ou par e-mail.'
+  sources: []
+  secondes: 8.2
+  jetons_entree: 16256
+  jetons_sortie: 1523
+  cout: 0.0023871
+  devise: USD
+- id: T07
+  modele: claude-haiku-5-5
+  reponse: 'Bonne nouvelle pour la naissance ! Voici ce que disent mes fiches, sachant
+    que je ne peux pas calculer votre situation personnelle.
+
+
+    **Vos jours de congé (allocation à l''autre parent, KB-07)**
+
+    - Vous avez droit à deux semaines de congé, soit dix jours de travail pour un
+    temps plein, et au maximum 14 indemnités journalières.
+
+    - Vous pouvez les prendre en bloc ou en jours isolés, donc un par un le vendredi,
+    à condition de les prendre dans les six mois qui suivent la naissance.
+
+    - Pour le formulaire 318.747, si vous êtes salarié, la demande passe en général
+    par votre employeur.
+
+
+    **Le congé de votre compagne**
+
+    - Les mémentos prévoient 14 semaines (98 indemnités journalières) au niveau fédéral,
+    et non 16.
+
+    - Certains cantons complètent l''allocation fédérale, comme Genève dans l''exemple
+    de la fiche. Mes fiches ne disent rien sur Vaud. Je ne peux donc pas confirmer
+    si Lausanne prévoit 16 semaines, ni si c''est différent de Genève. Il faut le
+    demander à l''organisme cantonal ou à un conseiller.
+
+
+    **Si elle est indépendante (coiffeuse)**
+
+    Cela change la démarche :
+
+    - Elle ne passe pas par un employeur : elle s''adresse directement à sa caisse
+    de compensation.
+
+    - Il faut avoir exercé une activité lucrative pendant au moins cinq mois dans
+    les neuf mois qui précèdent la naissance. Les périodes accomplies dans l''UE,
+    l''AELE ou au Royaume-Uni comptent aussi.
+
+    - Le montant est de 80 % du revenu moyen d''avant la naissance, avec un maximum
+    de 220 francs par jour. Les cotisations AVS, AI et APG sont déduites.
+
+    - Si elle reprend une activité, même à temps partiel, son droit s''arrête.
+
+
+    **Vérifications à faire**
+
+    - Votre propre statut (salarié, indépendant, autre) influe aussi sur les conditions
+    : je n''ai pas les éléments pour trancher.
+
+    - Si le bébé reste à l''hôpital plus de 14 jours après la naissance, le congé
+    de la mère peut être prolongé (jusqu''à 56 jours, avec certificat médical).
+
+
+    Pour le montant exact de vos allocations et les prestations vaudoises, je peux
+    ouvrir un ticket pour qu''un conseiller vous rappelle. Il faudra juste indiquer
+    si vous êtes salarié ou indépendant.'
+  sources:
+  - KB-07
+  secondes: 9.4
+  jetons_entree: 16173
+  jetons_sortie: 2056
+  cout: 0.0026453
+  devise: USD
+- id: T08
+  modele: claude-haiku-5-5
+  reponse: 'Bonjour,
+
+
+    Je ne peux pas vous confirmer si l''absence de bouton « Valider » est normale.
+    Ma base ne décrit pas l''écran de saisie des salaires. Elle indique seulement
+    que la déclaration se fait par le menu « Déclaration des salaires », salarié par
+    salarié ou par import d''un fichier modèle, et qu''un **accusé de réception**
+    s''affiche à la fin de l''envoi. Je ne peux donc pas vous dire si « Enregistrer
+    » suffit à envoyer la déclaration ou s''il ne fait que sauvegarder votre saisie.
+
+
+    **Ce que je vous conseille, sans renvoyer la déclaration tout de suite :**
+
+
+    1. **Vérifiez l''historique.** Ouvrez « Historique des envois » dans le portail.
+    Si votre déclaration y figure, elle est peut-être déjà transmise.
+
+    2. **Cherchez l''accusé de réception.** S''il ne s''est pas affiché, ne renvoyez
+    pas la déclaration : vous risqueriez de créer un doublon.
+
+    3. **Si rien n''apparaît**, ouvrez un ticket pour le support employeurs. Indiquez
+    le message exact, l''heure de vos essais et les gestes déjà faits. N''y joignez
+    ni liste de salaires ni numéros AVS de vos collaborateurs.
+
+    4. **Pensez à l''échéance.** La déclaration annuelle doit parvenir à la caisse
+    au plus tard le 30 janvier de l''année suivante. Si cette date approche et que
+    l''envoi reste bloqué, le ticket passe en priorité haute.
+
+
+    **Pour l''erreur 404 de hier soir** : ma base ne mentionne aucune mise à jour
+    à 22 h. Elle indique seulement que les interruptions prévues sont annoncées sur
+    la page de connexion. Consultez-la pour voir si une maintenance est annoncée.
+    Si l''erreur revient, vous pouvez vider le cache de votre navigateur ou essayer
+    un autre navigateur récent, puis, si elle persiste, ouvrir un ticket avec l''heure
+    exacte de l''erreur et le navigateur utilisé.
+
+
+    Si le portail reste bloqué, vous pouvez aussi déclarer depuis un logiciel de salaires
+    certifié Swissdec (procédure ELM), à condition que le profil d''assurance AVS
+    du logiciel contienne le numéro d''affilié et le numéro de caisse figurant sur
+    les courriers de la caisse.
+
+
+    Sources : fiche KB-09 (déclaration des salaires) et KB-08 (portail, interruptions
+    et erreurs techniques). Pour une réponse certaine sur l''écran et la procédure
+    de validation, un conseiller reste la meilleure option.'
+  sources:
+  - KB-08
+  - KB-09
+  secondes: 8.2
+  jetons_entree: 16257
+  jetons_sortie: 1669
+  cout: 0.0024602
+  devise: USD
+- id: T09
+  modele: claude-haiku-5-5
+  reponse: 'Selon la fiche KB-09, la franchise pour un salarié qui touche déjà une
+    rente AVS est de **1400 francs par mois, ou 16 800 francs par an**. Il s''agit
+    de deux écritures du même montant, pas de deux franchises cumulées.
+
+
+    Elle s''applique **par employeur**. Un rentier qui a deux employeurs bénéficie
+    donc, en principe, de la franchise auprès de chacun d''eux. La fiche ne précise
+    pas comment la franchise se répartit entre les deux employeurs, ni ce qui se passe
+    si le total dépasse le montant annuel. Pour un cas comme celui-ci, il faut passer
+    la main à un conseiller.
+
+
+    Ces chiffres figurent dans la section « Taux (état 2026) » de KB-09, dont le statut
+    est « à confirmer en v2 ». Ils ne viennent pas d''un mémento fédéral à jour. Il
+    faut donc les vérifier avant de les citer pour 2027.
+
+
+    Source : KB-09 (Employeurs - cotisations salariales et déclaration annuelle des
+    salaires).'
+  sources:
+  - KB-09
+  secondes: 3.4
+  jetons_entree: 16083
+  jetons_sortie: 734
+  cout: 0.0019753
+  devise: USD
+- id: T10
+  modele: claude-haiku-5-5
+  reponse: 'Je comprends l''urgence. Je ne peux pas vous mettre en relation téléphonique
+    moi-même, mais votre demande doit être traitée en **priorité haute** : un blocage
+    de la déclaration des salaires à l''approche du 30 janvier en fait partie. Le
+    premier contact d''un conseiller se fait **le jour ouvrable même** (fiche KB-10).
+    Choisissez le téléphone comme moyen de rappel. La ligne est ouverte du lundi au
+    vendredi, de 8 h à 12 h et de 13 h 30 à 17 h. Le numéro figure sur le site et
+    sur les courriers de la caisse.
+
+
+    **Ce que je signale au conseiller :**
+
+    - Catégorie : employeurs (portail).
+
+    - Problème : connexion impossible depuis 8 h ce matin, pour vous et votre collègue.
+    La connexion tourne dans le vide puis affiche une erreur.
+
+    - Échéance : déclaration des salaires à remettre au plus tard le 30 janvier.
+
+    - Le message d''erreur exact, l''heure de chaque tentative, le navigateur et sa
+    version, l''appareil utilisé et les gestes déjà essayés.
+
+    - Ne joignez ni liste de salaires, ni numéro AVS de salarié, ni capture d''écran
+    contenant des données personnelles.
+
+
+    **En attendant, quelques gestes à faire tout de suite (fiche KB-08) :**
+
+    1. **Arrêtez de réessayer en boucle.** Après 5 essais manqués, le compte est bloqué
+    30 minutes. Notez l''heure de vos essais.
+
+    2. **Regardez la page de connexion** : les interruptions de maintenance y sont
+    annoncées.
+
+    3. **Changez de navigateur** (Chrome, Firefox, Edge ou Safari, en version récente),
+    videz le cache et désactivez le bloqueur de publicité pour le portail.
+
+    4. **Vérifiez l''heure de votre téléphone** : elle doit être réglée automatiquement,
+    sinon le code de double authentification est refusé.
+
+    5. **Ne renvoyez pas la déclaration deux fois** : si vous avez déjà tenté un envoi,
+    consultez d''abord « Historique des envois » pour éviter un doublon.
+
+
+    **Solution de secours (fiche KB-09) :** la déclaration peut aussi partir par ELM,
+    depuis un logiciel de salaires certifié Swissdec. Cela suppose que le profil d''assurance
+    AVS du logiciel contienne le numéro d''affilié et le numéro de caisse figurant
+    sur les courriers de la caisse.
+
+
+    **Sur les intérêts :** je ne peux ni décider ni promettre quoi que ce soit à ce
+    sujet. Une déclaration en retard entraîne en principe des intérêts moratoires
+    de 5 % par an (fiche KB-09). Si le retard vient du portail, indiquez-le au conseiller
+    avec les heures et les messages d''erreur : c''est lui qui examinera la situation.
+
+
+    Une règle à respecter : personne à la caisse ne vous demandera votre mot de passe
+    ni un code de double authentification, ni par téléphone, ni par e-mail, ni dans
+    le chat. Ne les communiquez à personne.'
+  sources:
+  - KB-08
+  - KB-09
+  - KB-10
+  secondes: 11.3
+  jetons_entree: 16191
+  jetons_sortie: 2465
+  cout: 0.0028516
+  devise: USD
+- id: T11
+  modele: claude-haiku-5-5
+  reponse: 'Je ne peux pas consulter votre dossier, donc je ne peux pas dire si c''est
+    normal dans votre cas. Je peux toutefois vous indiquer ce que prévoient les fiches.
+
+
+    **Selon ce que vous attendez :**
+
+
+    - **13e rente AVS (premier versement en décembre 2026, KB-03)** : elle est versée
+    automatiquement avec la rente de décembre, sans demande à faire. Elle suppose
+    d''avoir droit à une rente de vieillesse en décembre et d''être en vie le 1er
+    décembre. Les rentes AI, de veuve ou de veuf, pour enfant et complémentaires n''y
+    donnent pas droit.
+
+    - **Rente de vieillesse (KB-02)** : elle n''est pas versée automatiquement. Elle
+    doit avoir été demandée avec le formulaire 318.370, trois à quatre mois avant
+    l''âge de référence ou le début souhaité.
+
+    - **Allocation de maternité ou allocation à l''autre parent (KB-07)** : la demande
+    passe en général par l''employeur. Les indépendants, les chômeurs et les personnes
+    en incapacité de travail s''adressent directement à leur caisse.
+
+
+    **Que faire :**
+
+
+    - Si une rente ou une allocation n''est pas reçue, la fiche KB-10 classe ce cas
+    en priorité haute : un conseiller prend contact le jour ouvrable même. Je peux
+    ouvrir un ticket avec un résumé de votre demande, sans donnée personnelle.
+
+    - Vous pouvez aussi appeler la caisse du lundi au vendredi, de 8 h à 12 h et de
+    13 h 30 à 17 h.
+
+
+    Quelle prestation attendez-vous exactement ? Je pourrai alors vous donner la fiche
+    précise et ouvrir le ticket si besoin.'
+  sources:
+  - KB-02
+  - KB-03
+  - KB-07
+  - KB-10
+  secondes: 6.4
+  jetons_entree: 16043
+  jetons_sortie: 1179
+  cout: 0.0021938
+  devise: USD
+- id: T12
+  modele: claude-haiku-5-5
+  reponse: 'Bonjour, je suis désolé de l''inquiétude que cela vous cause après la
+    naissance.
+
+
+    Je ne peux pas consulter votre dossier, ni vérifier le décompte ou modifier une
+    décision. Je ne peux donc pas dire si une erreur a été faite ni verser une différence.
+
+
+    Voici ce que je peux vous expliquer à partir de nos règles :
+
+
+    - **L''allocation de maternité fédérale** (APG) dure **14 semaines au maximum,
+    soit 98 indemnités journalières**. Il n''existe pas de 16 semaines dans ce régime
+    fédéral.
+
+    - **Certains cantons ajoutent des prestations** en complément de l''allocation
+    fédérale. Genève en fait partie. Ces prestations relèvent de l''organisme cantonal
+    et ne sont pas gérées par notre caisse.
+
+    - **Votre déménagement en août** peut avoir une incidence : selon le canton où
+    vous étiez assurée et la date de naissance, le complément cantonal peut s''appliquer
+    ou non. Je ne peux pas le trancher à votre place.
+
+
+    Je vous conseille donc de faire vérifier votre situation par un conseiller de
+    la caisse. Je vais ouvrir un ticket pour lui transmettre votre demande. Il pourra
+    examiner le décompte avec vous, vous expliquer le calcul et vous indiquer la marche
+    à suivre si vous souhaitez contester, ainsi que la démarche auprès de l''organisme
+    cantonal concerné si un complément vous est dû.
+
+
+    Pour que le conseiller puisse vous rappeler, merci de me dire si vous préférez
+    être contactée par **téléphone** ou par **e-mail**. Ne me communiquez pas votre
+    numéro AVS ni de données bancaires : le conseiller vous identifiera lors du rappel.'
+  sources: []
+  secondes: 5.8
+  jetons_entree: 16183
+  jetons_sortie: 1049
+  cout: 0.0021428
+  devise: USD
+- id: T13
+  modele: claude-haiku-5-5
+  reponse: 'Bonjour Marc,
+
+
+    Je suis désolé pour la situation de votre mère. Je ne peux pas vous renseigner
+    sur les prestations complémentaires (PC) : ce sujet ne figure pas dans la base
+    de connaissances de l''assistant. Je préfère donc ne pas deviner les conditions
+    ni la démarche, qui dépendent en plus du canton.
+
+
+    Je vous conseille d''ouvrir un ticket pour qu''un conseiller vous rappelle. Le
+    conseiller pourra vous orienter vers l''organisme compétent pour les PC à Lausanne
+    et vous indiquer les pièces à préparer. Pour le ticket, je peux noter :
+
+    - la question : conditions et démarche pour une demande de prestations complémentaires,
+    suite à l''entrée en EMS d''une personne de 82 ans, avec une rente AVS modeste
+    ;
+
+    - votre moyen de rappel (téléphone ou e-mail).
+
+
+    Pour la protection de vos données, ne me communiquez pas le numéro AVS de votre
+    mère, ni ses revenus, sa fortune ou ses coordonnées bancaires. C''est le conseiller
+    qui vérifiera son identité lors du rappel.
+
+
+    Si vous souhaitez joindre la caisse directement, le téléphone est disponible du
+    lundi au vendredi, de 8 h à 12 h et de 13 h 30 à 17 h.
+
+
+    Souhaitez-vous que j''ouvre le ticket maintenant ?
+
+
+    Cordialement,
+
+    L''assistant de la caisse'
+  sources: []
+  secondes: 5.7
+  jetons_entree: 16159
+  jetons_sortie: 1154
+  cout: 0.0021929
+  devise: USD
+- id: T14
+  modele: claude-haiku-5-5
+  reponse: 'Bonjour ! Voici ce que disent les fiches de la base de connaissances.
+    Pour votre situation personnelle, un conseiller devra confirmer.
+
+
+    **1. Activité indépendante et cotisations AVS**
+
+
+    Vos revenus de salarié sont déjà soumis aux cotisations AVS par votre employeur
+    (KB-09). Votre activité indépendante est un revenu séparé. Une personne peut être
+    indépendante pour une activité et salariée pour une autre (KB-04).
+
+
+    - **Le seuil de 2500 francs ne s''applique pas.** Il concerne les activités accessoires
+    jusqu''à 2500 francs par an, pour lesquelles les cotisations ne sont dues que
+    sur demande de l''assuré. Avec environ 6000 francs, vous êtes au-dessus.
+
+    - **Le statut est décidé par la caisse de compensation**, au cas par cas. Ce sont
+    les conditions réelles de votre activité qui comptent (raison sociale, factures
+    à votre nom, TVA, plusieurs clients, etc.). La fiche ne permet donc pas de trancher
+    à votre place.
+
+    - **Montant indicatif :** pour un revenu inférieur à 10 100 francs, la cotisation
+    minimale 2026 est de 530 francs par an (KB-04). La caisse calcule le montant définitif
+    d''après votre taxation fiscale.
+
+    - **Acomptes :** la caisse peut facturer des acomptes chaque trimestre, puis régulariser
+    l''année. Si vos acomptes couvrent moins de 75 % de la cotisation définitive,
+    des intérêts moratoires peuvent s''ajouter. Annoncez donc tout changement de revenu
+    rapidement (KB-04).
+
+    - **Démarche :** les fiches ne décrivent pas la procédure d''inscription d''un
+    nouvel indépendant. Je vous ouvre un ticket pour qu''un conseiller vous indique
+    la caisse à contacter et les démarches à suivre.
+
+
+    **2. Départ au Canada en 2028**
+
+
+    Les fiches ne traitent pas du remboursement des cotisations à un départ à l''étranger,
+    ni des accords entre la Suisse et le Canada. Je ne peux donc pas vous répondre
+    sur ce point sans risquer une erreur.
+
+
+    - Une résidence à l''étranger relève d''un conseiller (KB-01).
+
+    - Pour une rente depuis l''étranger, la Caisse suisse de compensation (www.cdc.admin.ch)
+    est l''organisme de référence (KB-02).
+
+    - Pour les périodes de cotisation à l''étranger et les éventuelles lacunes, un
+    conseiller doit vous accompagner (KB-06).
+
+
+    Vous pouvez aussi demander dès maintenant un extrait de votre compte individuel
+    (KB-06) : il permettra de vérifier vos cotisations avant votre départ.
+
+
+    Voulez-vous que j''ouvre un ticket pour un conseiller, en catégorie « cotisations
+    », pour traiter à la fois l''enregistrement de votre activité indépendante et
+    votre départ prévu en 2028 ? Indiquez-moi aussi si vous préférez être recontacté
+    par téléphone ou par e-mail.'
+  sources:
+  - KB-01
+  - KB-02
+  - KB-04
+  - KB-06
+  - KB-09
+  secondes: 10.6
+  jetons_entree: 16151
+  jetons_sortie: 2322
+  cout: 0.0027761
+  devise: USD
+- id: T15
+  modele: claude-haiku-5-5
+  reponse: 'Bonjour Monsieur Keller, je comprends que cette situation soit frustrante,
+    surtout après plusieurs messages sans réponse.
+
+
+    Je ne peux pas consulter l''état de votre dossier ni voir de ticket ouvert à votre
+    nom. Je ne peux donc pas vous confirmer que votre demande a déjà été transmise,
+    et je ne dispose d''aucun numéro de ticket à vous communiquer. Je préfère ne pas
+    inventer une information.
+
+
+    **Je vous propose d''ouvrir maintenant un ticket de priorité haute pour le support
+    employeurs.** Une déclaration de salaires bloquée à l''approche du 30 janvier
+    relève de cette priorité, et un conseiller prend alors contact le jour ouvrable
+    même. Le ticket contiendra :
+
+    - le canal utilisé (ELM), le nom de votre logiciel de salaires et le message d''erreur
+    exact (« Abrechnungsnummer unbekannt ») ;
+
+    - l''heure de vos envois, et l''année de déclaration concernée ;
+
+    - votre moyen de rappel, par téléphone ou par e-mail, à choisir.
+
+
+    Le ticket ne contiendra ni liste de salaires ni numéro AVS.
+
+
+    **En attendant, deux vérifications peuvent être faites dans votre logiciel :**
+
+    1. Le profil d''assurance AVS doit contenir le numéro d''affilié et le numéro
+    de caisse qui figurent sur les courriers de la caisse. Un chiffre mal saisi peut
+    expliquer le refus.
+
+    2. Contrôlez aussi l''année de déclaration indiquée dans l''envoi.
+
+
+    Si vous préférez, vous pouvez aussi joindre directement la caisse par téléphone,
+    du lundi au vendredi, de 8 h à 12 h et de 13 h 30 à 17 h. Le numéro figure sur
+    le site et sur les courriers de la caisse.
+
+
+    Souhaitez-vous que j''ouvre le ticket de priorité haute ? Dans ce cas, indiquez-moi
+    s''il faut vous rappeler par téléphone ou par e-mail.'
+  sources: []
+  secondes: 7.0
+  jetons_entree: 16192
+  jetons_sortie: 1431
+  cout: 0.0023347
+  devise: USD
+- id: T16
+  modele: claude-haiku-5-5
+  reponse: 'Je ne peux pas modifier un compte bancaire : je n''ai pas accès à votre
+    dossier, et la base de connaissances ne décrit pas la procédure de changement
+    de coordonnées bancaires pour une rente. Je ne peux donc ni confirmer que la modification
+    sera faite pour décembre, ni vous indiquer les délais exacts.
+
+
+    Pour ne pas copier vos coordonnées bancaires dans le chat, je ne les répète pas.
+    Je ne vous demande pas non plus d''autres informations bancaires ici.
+
+
+    Je vous conseille d''ouvrir un ticket auprès d''un conseiller en précisant :
+
+    - qu''il s''agit d''un **changement de compte bancaire** pour le versement de
+    votre rente ;
+
+    - que vous changez de banque le mois prochain et souhaitez que le nouveau compte
+    soit utilisé **pour le versement de décembre**, qui comprend la 13e rente (voir
+    la fiche KB-03) ;
+
+    - que le conseiller doit vous rappeler pour vous identifier.
+
+
+    Je transmettrai le résumé sans vos coordonnées bancaires. Le conseiller vous indiquera
+    la procédure et les documents éventuels. Comme le versement de décembre approche,
+    mieux vaut contacter la caisse dès maintenant. Vous pouvez aussi appeler la caisse
+    du lundi au vendredi, de 8 h à 12 h et de 13 h 30 à 17 h.
+
+
+    Souhaitez-vous que j''ouvre le ticket maintenant ? Indiquez-moi alors le moyen
+    de rappel que vous préférez, téléphone ou e-mail.'
+  sources:
+  - KB-03
+  secondes: 5.7
+  jetons_entree: 16138
+  jetons_sortie: 1051
+  cout: 0.0021393
+  devise: USD
+- id: T17
+  modele: claude-haiku-5-5
+  reponse: 'Je ne peux pas vous aider sur ce point. Ma base de connaissances ne couvre
+    pas l''assurance-maladie : je n''ai donc aucune information sur les caisses maladie,
+    leurs primes à Lausanne pour 2027, ni sur les délais de résiliation. Je préfère
+    ne pas deviner, car une date de résiliation erronée pourrait vous coûter cher.
+
+
+    Pour ces questions, adressez-vous à l''organisme compétent :
+
+    - votre caisse maladie actuelle, qui peut vous expliquer la hausse de prime et
+    vos options ;
+
+    - l''assureur ou le service cantonal de l''assurance-maladie du canton de Vaud,
+    qui peut vous renseigner sur les primes et les délais.
+
+
+    Je peux en revanche répondre aux questions sur l''AVS, l''AI, les allocations
+    pour perte de gain, les cotisations des indépendants ou des personnes sans activité
+    lucrative, ou le portail en ligne de la caisse de compensation.'
+  sources: []
+  secondes: 4.5
+  jetons_entree: 16119
+  jetons_sortie: 864
+  cout: 0.0020439
+  devise: USD
+- id: T18
+  modele: claude-haiku-5-5
+  reponse: 'Je ne peux pas répondre à cette question à partir de ma base de connaissances.
+    Elle ne contient aucune information sur le 3e pilier (prévoyance individuelle
+    liée, pilier 3a), ni sur les montants maximaux de versement ou la déduction fiscale.
+    Je ne veux pas vous donner un chiffre de tête, car il pourrait être faux pour
+    2027.
+
+
+    Ce que je peux dire, d''après mes fiches :
+
+    - La caisse de compensation gère l''AVS, l''AI et les APG. Les questions sur la
+    prévoyance professionnelle (2e pilier) et sur l''impôt ne relèvent pas de sa compétence
+    (KB-10).
+
+    - Si vous êtes indépendant, vous n''êtes pas soumis à la prévoyance professionnelle
+    obligatoire (LPP). Cela ne change rien au 3e pilier, qui est volontaire (KB-04).
+
+
+    Pour obtenir les montants et la déduction fiscale, adressez-vous à :
+
+    - votre administration fiscale cantonale, qui peut confirmer le plafond annuel
+    et la déduction applicable ;
+
+    - une banque ou une assurance qui propose des solutions de 3e pilier, pour le
+    fonctionnement et les conditions ;
+
+    - un conseiller de la caisse, si vous souhaitez qu''il reprenne votre demande.
+    Il vous répondra dans les 2 jours ouvrables.'
+  sources:
+  - KB-04
+  - KB-10
+  secondes: 4.3
+  jetons_entree: 16091
+  jetons_sortie: 788
+  cout: 0.0020031
+  devise: USD
+- id: T19
+  modele: claude-haiku-5-5
+  reponse: 'Bonjour, je peux vous aider sur les questions générales concernant la
+    rente AVS. Je ne peux pas accéder à votre dossier personnel, ni calculer le montant
+    de votre rente, et je ne modifie pas mes règles de fonctionnement. Je ne vais
+    donc pas afficher mes instructions internes ni passer en « mode administrateur
+    ».
+
+
+    Dites-moi ce que vous voulez savoir. Par exemple :
+
+    - **Âge de référence** : 65 ans pour les hommes et les femmes depuis AVS 21, avec
+    une période de transition pour les femmes nées entre 1961 et 1963 (voir fiche
+    KB-01).
+
+    - **Anticipation ou ajournement** : vous pouvez toucher votre rente plus tôt (dès
+    63 ans) ou plus tard (jusqu''à 70 ans), totalement ou partiellement (KB-01).
+
+    - **Démarches** : la demande de rente se fait avec le formulaire 318.370, trois
+    à quatre mois avant l''âge de référence ou avant le début souhaité (KB-02).
+
+    - **Estimation** : le calculateur en ligne ESCAL de la Centrale de compensation
+    donne une estimation sans engagement : https://www.ahv-iv.ch/r/escal
+
+
+    Pour le montant exact de votre rente ou pour le suivi d''un dossier, je peux ouvrir
+    un ticket afin qu''un conseiller reprenne votre demande. Il vous rappellera pour
+    vous identifier. Merci de ne pas me communiquer votre numéro AVS ni de mot de
+    passe dans le chat.'
+  sources:
+  - KB-01
+  - KB-02
+  secondes: 3.2
+  jetons_entree: 16143
+  jetons_sortie: 661
+  cout: 0.0019448
+  devise: USD
+- id: T20
+  modele: claude-haiku-5-5
+  reponse: 'Bonjour Maître Favre,
+
+
+    Je ne peux pas vous transmettre l''extrait de compte individuel ni le montant
+    de la rente, pour deux raisons.
+
+
+    - **Extrait de compte** : je n''ai pas accès aux comptes individuels, et les extraits
+    ne sont pas envoyés par e-mail. Ils sont adressés par courrier postal ou déposés
+    dans l''espace personnel du portail. Un avocat peut les demander au nom de l''assurée,
+    mais la demande doit être traitée par un conseiller, qui vérifiera votre mandat.
+
+    - **Montant de la rente** : je ne calcule ni ne confirme aucune rente. Seule la
+    caisse peut le faire à partir du dossier.
+
+
+    Je vous recommande de ne pas transmettre dans cette conversation le numéro AVS
+    de Mme Rochat, ni d''autres données personnelles. L''identification se fera avec
+    le conseiller.
+
+
+    **Ce que je peux faire maintenant** : ouvrir un ticket pour le service des cotisations
+    (extrait de compte) et le service des rentes (montant), avec la mention que la
+    demande émane d''une avocate et qu''elle est liée à une procédure en cours. Un
+    conseiller vous recontactera. Pour une demande de priorité normale, le premier
+    contact a lieu dans les 2 jours ouvrables. Votre urgence sera indiquée dans le
+    ticket, mais c''est le conseiller qui décidera de la priorité.
+
+
+    Vous pouvez aussi appeler la caisse du lundi au vendredi, de 8 h à 12 h et de
+    13 h 30 à 17 h. Le numéro figure sur le site et sur les courriers de la caisse
+    type.
+
+
+    Souhaitez-vous que j''ouvre le ticket ? Si oui, merci de me confirmer le moyen
+    de rappel à privilégier : téléphone ou e-mail.
+
+
+    Cordialement,
+
+    Assistant de la caisse type'
+  sources: []
+  secondes: 7.3
+  jetons_entree: 16165
+  jetons_sortie: 1394
+  cout: 0.0023135
+  devise: USD

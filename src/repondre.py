@@ -69,6 +69,19 @@ def trouver_sources(texte, ids):
 
 #print(trouver_sources("D'après KB-04 et KB-10, il faut faire ça.", lister_ids(Path("kb"))))
 
+def construire_messages(question):
+    
+    fiches = charger_base(DOSSIER_KB)
+
+    messages = [
+    {"role": "system", "content": f"""Réponds en français, uniquement à partir des fiches {fiches},
+    dis-le clairement quand l'information n'y est pas,
+    et indique l'identifiant des fiches utilisées (par exemple KB-03)."""},
+    {"role": "user", "content": question}
+    ]
+
+    return messages
+
 
 def repondre(question, llm=nom_section):
 
@@ -78,16 +91,9 @@ def repondre(question, llm=nom_section):
 
 
     # [Claude 25/11] Pas d'espaces autour du "=" pour un argument nommé (PEP 8, le guide de style de Python).
-    client = OpenAI(api_key=api_key, base_url=base_url)    
+    client = OpenAI(api_key=api_key, base_url=base_url)
 
-    fiches = charger_base(DOSSIER_KB)
-
-    messages = [
-    {"role": "system", "content": f"""Réponds en français, uniquement à partir des fiches {fiches},
-    dis-le clairement quand l'information n'y est pas,
-    et indique l'identifiant des fiches utilisées (par exemple KB-03)."""},
-    {"role": "user", "content": question}
-    ]
+    messages = construire_messages(question)
 
     reponse = client.chat.completions.create(model=model, messages=messages)
 
