@@ -1,6 +1,10 @@
 # support-agent
 
-Agent de support IA pour une caisse de compensation : il répond aux questions des assurés à partir d'une base de connaissances et cite ses sources. Remplacez les fiches par les vôtres et choisissez le modèle dans un fichier de configuration. Le contenu de ce dépôt (fiches, questions) est rédigé pour la démonstration. Les fiches citent en tête leur source publique ou signalent qu'elles sont fictives. Aucune donnée réelle de client. Version 0.1, en cours de mesure.
+Agent de support IA pour une caisse de compensation : il répond aux questions des assurés à partir d'une base de connaissances et cite ses sources. Remplacez les fiches par les vôtres et choisissez le modèle dans un fichier de configuration. Le contenu de ce dépôt (fiches, questions) est rédigé pour la démonstration. Les fiches citent en tête leur source publique ou signalent qu'elles sont fictives. Aucune donnée réelle de client.
+
+**Résultats v0.1** (20 questions, note sur 2, consigne pas encore travaillée). Hébergés en Suisse chez Infomaniak : Qwen3.8 (bêta) 1,15, Mistral Small 4 0, Apertus v1.5 (bêta) 0. Hébergé hors de Suisse : Claude Haiku 5.5 0,90. Méthode et limites : [tableau.md](resultats/tableau.md).
+
+**Pas encore en v0.1 :** l'agent n'ouvre pas de ticket, n'a pas de règle de passage de main, et la route `/ask` n'a pas d'authentification. Détail : [registre des risques](docs/risk-register.md).
 
 © 2026 Clément Bernard. Tous droits réservés. Pour l'utiliser dans votre caisse : https://www.linkedin.com/in/clembernard22/.
 
@@ -20,6 +24,8 @@ Toutes les commandes se tapent dans PowerShell.
 - [Python](https://www.python.org/downloads/) 3.14 (version utilisée pour le projet) ; pendant l'installation, cocher l'ajout de Python au `PATH`
 - [VS Code](https://code.visualstudio.com/)
 - [Claude Code](https://claude.com/claude-code) (extension pour VS Code, avec un compte Claude)
+
+VS Code et Claude Code sont facultatifs : ils servent à développer, pas à lancer l'agent.
 
 Pour vérifier Git et Python :
 
@@ -97,7 +103,7 @@ L'installation est réussie si la réponse contient un texte et des sources (`KB
 | `eval/` | le banc de questions, `questions.yaml` : 20 demandes de test avec leur corrigé, que l'agent ne lit pas |
 | `src/` | le code : la route `POST /ask` (`api.py`), la réponse du modèle (`repondre.py`, avec une version LangChain), le banc (`banc.py`) et la préparation de la notation |
 | `resultats/` | les réponses et les notes du banc ; la synthèse est dans [`tableau.md`](resultats/tableau.md) |
-| `docs/` | la gouvernance, dont le [registre des risques](docs/risk-register.md) |
+| `docs/` | la gouvernance, dont le [registre des risques](docs/risk-register.md), et le [runbook du banc](docs/runbook-banc.md) |
 | `config.toml` | le choix du modèle et les réglages de chaque fournisseur |
 | `requirements.txt` | les dépendances Python, en versions figées |
 | `.env.example` | le modèle du fichier `.env`, sans aucune clé |
