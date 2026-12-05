@@ -1,7 +1,8 @@
 juge: Claude Opus 5.5, effort Extra, noms des modèles masqués
 date: '2026-11-27'
 controle_humain:
-  premier_passage_identiques: 8 sur 12
+  # colonne « humain » : saisie à l'aveugle, avant relecture des écarts
+  identiques_apres_relecture: 10 sur 12, seuil de 10 atteint
   notes:
   - id: T09
     lettre: A

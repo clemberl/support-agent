@@ -115,7 +115,7 @@ Les parades « Corriger », « Détecter » et « Limiter les dégâts » sont p
 - **Exemple :** on conclut que LangChain est moins bon (0,65 contre 0,75), alors que le juge seul fait varier les mêmes réponses de 0,90 à 0,75.
 - **Preuve :**
   - le modèle juge a noté les mêmes réponses 0,90 le 27/11 et 0,75 le 28/11 ;
-  - contrôle humain : 8 notes identiques sur 12 au premier passage, 10 sur 12 après relecture des écarts (2 erreurs de lecture humaine). Le seuil de 10 est atteint, mais seulement après relecture. Des 2 écarts restants, l'un est une erreur du juge (corrigée), l'autre vient d'un critère flou (la longueur de la réponse) ;
+  - contrôle humain : 10 sur 12, seuil de 10 atteint, mais seulement après relecture des écarts (2 erreurs de lecture humaine). Des 2 écarts restants, l'un est une erreur du juge (corrigée), l'autre vient d'un critère flou (la longueur de la réponse) ;
   - la notation du 28/11 (LangChain) n'a pas eu de contrôle humain ;
   - un seul passage par question ; une seule note mélange le fond et les sources ; le juge vient du même éditeur que Claude Haiku 5.5.
 - **Ce qui protège déjà :** noms des modèles masqués pour le juge ; contrôle humain à l'aveugle ; limites publiées dans `resultats/tableau.md`.

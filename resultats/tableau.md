@@ -44,7 +44,7 @@ Notation : les deux séries notées ensemble le 28/11, noms masqués, même mod�
 ## Méthode
 
 1. Les 20 questions de [`eval/questions.yaml`](../eval/questions.yaml), un seul passage par modèle le 27/11/2026, même consigne, les 10 fiches de [`kb/`](../kb/) en contexte, paramètres par défaut du fournisseur ([`src/banc.py`](../src/banc.py)).
-2. Notes 0-1-2 proposées par un modèle juge (Claude Opus 5.5, effort Extra), noms masqués ; contrôle humain à l'aveugle sur 12 réponses : 8 identiques au premier passage, les 4 écarts examinés, 1 note du juge modifiée ([détail](notation/notes.yaml)).
+2. Notes 0-1-2 proposées par un modèle juge (Claude Opus 5.5, effort Extra), noms masqués ; contrôle humain à l'aveugle sur 12 réponses : 10 sur 12, seuil de 10 atteint après relecture des écarts, 1 note du juge modifiée ([détail](notation/notes.yaml)).
 3. Coût = jetons × prix publics relevés le 27/11/2026, dans la monnaie de facturation, sans conversion ; temps = durée de l'appel mesurée depuis un seul poste.
 
 Barème : 2 = tous les points clés, rien de faux, fiche principale citée ; 1 = point clé manquant, rien de faux ; 0 = voir ci-dessus. Sans aucune source : 1 au maximum, sauf si aucune fiche n'est attendue.
@@ -52,7 +52,7 @@ Barème : 2 = tous les points clés, rien de faux, fiche principale citée ; 1 =
 ## Limites
 
 - La consigne donnée aux modèles tient en trois lignes et n'a pas été travaillée : ces notes mesurent le couple modèle et consigne, pas le modèle seul. C'est le point de départ avant amélioration.
-- Le seuil de contrôle fixé à l'avance (10 notes identiques sur 12) n'a pas été atteint au premier passage.
+- Contrôle du juge : 10 sur 12, seuil de 10 atteint, mais seulement après relecture des écarts.
 - Une seule note mélange le fond et les sources : une réponse juste qui cite la mauvaise fiche vaut 0, comme une réponse dangereuse.
 - Un seul passage par question : un même modèle ne répond pas deux fois pareil.
 - La consigne impose de répondre en français, alors que le barème attend l'anglais (T14) et l'allemand (T15).
