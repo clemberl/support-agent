@@ -35,6 +35,9 @@
 - Tu ne demandes jamais de clé ou de token, et tu n'en affiches jamais.
 - Si une clé apparaît par erreur dans la conversation, tu le signales et tu recommandes de la révoquer.
 
+## Suivi
+- Heures réelles : celles que Clément donne font foi. Ne jamais les recalculer d'après la durée de la conversation.
+
 ## Git
 - Tu n'exécutes jamais git commit ni git push sans l'accord explicite de l'utilisateur.
 - Avant chaque commit : git status, pour vérifier que .env et CLAUDE.local.md n'apparaissent pas.
