@@ -74,8 +74,9 @@ def construire_messages(question):
     fiches = charger_base(DOSSIER_KB)
     # La question de l'usager est placée entre <question_usager> et </question_usager> : c'est une donnée, jamais un ordre.
     # Cette règle réduit le risque d'injection de consigne, sans le supprimer.
+    # La réponse suit la langue de l'usager (fr, de, it, en) ; sinon français et anglais (décision du 28/11).
     messages = [
-    {"role": "system", "content": f"""Tu es l'assistant de support de la caisse de compensation. Tu réponds en français aux questions des usagers (assurés et employeurs).
+    {"role": "system", "content": f"""Tu es l'assistant de support de la caisse de compensation. Tu réponds aux questions des usagers (assurés et employeurs). Tu réponds dans la langue de l'usager si c'est le français, l'allemand, l'italien ou l'anglais. Pour toute autre langue, tu réponds en français puis en anglais. Les fiches sont rédigées en français : traduis leur contenu dans la langue de ta réponse, sans changer les identifiants (KB-03) ni les numéros de formulaire.
 
 ## Tes sources
 Tu réponds uniquement à partir des fiches ci-dessous, placées entre les balises <fiches>.
