@@ -76,6 +76,13 @@ Ouvrir `.env` et remplir les valeurs depuis le gestionnaire de mots de passe, sa
 |---|---|
 | `ANTHROPIC_API_KEY` | les modèles Anthropic (Haiku, le modèle par défaut) |
 | `INFOMANIAK_API_TOKEN` et `INFOMANIAK_PRODUCT_ID` | les modèles hébergés chez Infomaniak (Mistral, Apertus, Qwen) |
+| `AGENT_API_KEY` | la clé d'accès à l'API de l'agent : sans elle, `POST /ask` refuse toute demande |
+
+`AGENT_API_KEY` ne vient d'aucun service : on la génère soi-même, puis on la colle dans `.env`. Cette commande affiche une clé aléatoire :
+
+```powershell
+python -c "import secrets; print(secrets.token_urlsafe(32))"
+```
 
 Le fichier `.env` n'est jamais versionné. Le modèle utilisé se choisit dans `config.toml` (ligne `llm`).
 
@@ -85,13 +92,15 @@ Le fichier `.env` n'est jamais versionné. Le modèle utilisé se choisit dans `
 python -m uvicorn api:app --app-dir src
 ```
 
-Ouvrir http://127.0.0.1:8000/docs, déplier `POST /ask`, cliquer sur « Try it out », puis envoyer :
+Ouvrir http://127.0.0.1:8000/docs, cliquer sur « Authorize » (le cadenas), coller la valeur de `AGENT_API_KEY` prise dans `.env`, puis valider avec « Authorize » et fermer. Déplier ensuite `POST /ask`, cliquer sur « Try it out », puis envoyer :
 
 ```json
 {"question": "Comment demander ma rente ?"}
 ```
 
 L'installation est réussie si la réponse contient un texte et des sources (`KB-...`). Cet appel au modèle est payant.
+
+Réponses d'erreur : 401 (« Clé d'accès invalide ») si la clé est absente ou fausse ; 500 (« Clé d'accès non configurée ») si `AGENT_API_KEY` est vide dans `.env` du serveur.
 
 `Ctrl+C` arrête l'API.
 
@@ -101,7 +110,7 @@ L'installation est réussie si la réponse contient un texte et des sources (`KB
 |---|---|
 | `kb/` | la base de connaissances : 10 fiches Markdown avec un en-tête (identifiant, titre, source, date de vérification) |
 | `eval/` | le banc de questions, `questions.yaml` : 20 demandes de test avec leur corrigé, que l'agent ne lit pas |
-| `src/` | le code : la route `POST /ask` (`api.py`), la réponse du modèle (`repondre.py`, avec une version LangChain), le banc (`banc.py`) et la préparation de la notation |
+| `src/` | le code : la route `POST /ask`, protégée par une clé d'accès (`api.py`), la réponse du modèle (`repondre.py`, avec une version LangChain), le banc (`banc.py`) et la préparation de la notation |
 | `resultats/` | les réponses et les notes du banc ; la synthèse est dans [`tableau.md`](resultats/tableau.md) |
 | `docs/` | la gouvernance, dont le [registre des risques](docs/risk-register.md), et le [runbook du banc](docs/runbook-banc.md) |
 | `config.toml` | le choix du modèle et les réglages de chaque fournisseur |
