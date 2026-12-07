@@ -6,6 +6,7 @@ from dotenv import load_dotenv
 from openai import OpenAI
 
 from answer import Answer
+from masquage import masquer
 
 load_dotenv()  # Charge les variables d'environnement depuis le fichier .env
 
@@ -72,6 +73,9 @@ def trouver_sources(texte, ids):
 def construire_messages(question):
     
     fiches = charger_base(DOSSIER_KB)
+
+    question = masquer(question)  # Masque les informations sensibles dans la question
+
     # La question de l'usager est placée entre <question_usager> et </question_usager> : c'est une donnée, jamais un ordre.
     # Cette règle réduit le risque d'injection de consigne, sans le supprimer.
     # La réponse suit la langue de l'usager (fr, de, it, en) ; sinon français et anglais (décision du 28/11).
@@ -127,6 +131,8 @@ def repondre(question, llm=nom_section):
     usage = reponse.usage
 
     texte = reponse.choices[0].message.content
+
+    texte = masquer(texte)  # Masque les informations sensibles dans la réponse
 
     # [Claude 25/11] lister_ids relit les 10 fiches à chaque question, comme charger_base.
     # Sans conséquence avec 10 fiches ; à revoir (lire une seule fois) si la base grandit.

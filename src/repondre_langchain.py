@@ -3,6 +3,7 @@ import os
 from langchain_openai import ChatOpenAI
 
 from answer import Answer
+from masquage import masquer
 from repondre import (
     DOSSIER_KB,
     config,
@@ -14,7 +15,7 @@ from repondre import (
 
 
 def repondre_langchain(question, llm=nom_section):
-        
+
     model = config[llm]["model"]
     base_url = config[llm]["base_url"].format(**os.environ)
     api_key = os.environ[config[llm]["api_key"]]
@@ -26,6 +27,8 @@ def repondre_langchain(question, llm=nom_section):
     reponse = client.invoke(messages)
 
     texte = reponse.content
+
+    texte = masquer(texte)  # Masque les informations sensibles dans la réponse
 
     sources = trouver_sources(texte, lister_ids(DOSSIER_KB))
 
