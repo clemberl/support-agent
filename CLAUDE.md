@@ -8,6 +8,7 @@
 
 ## Produit
 - Objectif : au 28/02/2027, la v1.0 d'un agent de support pour une caisse de compensation type (fictive). Il répond depuis la base de connaissances en citant ses sources, ouvre des tickets et passe la main à un humain. Son modèle est interchangeable (plateforme du marché ou modèle souverain hébergé en Suisse), et l'ensemble est mesuré sur un jeu de questions.
+- Produit configurable pour tout client, quel que soit son pays : rien de propre à une entreprise ou à un pays dans le code. Tout cela va dans le dossier de configuration du client, en fichiers seulement (base, consignes, questions, modèles et hébergement, intégration, motifs de masquage activés ou non). Le code est le même pour tous. Si une demande conduit à écrire dans le code quelque chose de propre à un client ou à un pays, signale-le avant de l'écrire.
 - La page projet Notion fait foi : en cas d'écart, c'est elle qui l'emporte.
 - Construction en sprints : code, base de connaissances, mesure, gouvernance.
 
