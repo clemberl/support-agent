@@ -12,6 +12,9 @@
 - La page projet Notion fait foi : en cas d'écart, c'est elle qui l'emporte.
 - Construction en sprints : code, base de connaissances, mesure, gouvernance.
 
+## Architecture
+- Tout accès à l'outil de tickets (aujourd'hui Jira Service Management : lecture, création, note interne, réponse à l'usager) passe par un seul module, src/tickets.py, créé avec AGT-53. Aucun autre fichier n'appelle son API ni ne lit ses identifiants (un chargeur de configuration commun peut charger le .env ; seul src/tickets.py utilise les valeurs de l'outil de tickets). Le Tech lead le vérifie à chaque relecture. Si une demande conduit à appeler l'outil de tickets ailleurs, signale-le avant d'écrire.
+
 ## Données
 - Aucune donnée réelle de client ou d'employeur, ni dans le code, ni dans les tests, ni dans les exemples, ni dans la base de connaissances. Uniquement des données fictives ou des textes publics.
 - Le dépôt est public : rien de privé dans les fichiers versionnés. Le contexte privé va dans CLAUDE.local.md (non versionné).
