@@ -1,4 +1,4 @@
-# Anthropic
+# LLM
 
 llm = "Haiku"
 banc = ["Haiku", "Mistral", "Apertus", "Qwen"]
@@ -50,3 +50,11 @@ api_key = "INFOMANIAK_API_TOKEN"
 prix_entree = 0.40
 prix_sortie = 3.00
 devise = "CHF"
+
+# Outil Service desk
+
+[JSM]
+service_desk_id = "3"
+request_type_id = "14"
+base_url = "https://api.atlassian.com/ex/jira/{JSM_CLOUD_ID}/rest/servicedeskapi"
+api_key = "JSM_API_TOKEN"
