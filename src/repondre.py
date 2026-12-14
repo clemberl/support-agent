@@ -20,6 +20,11 @@ nom_section = config["llm"]
 # [Claude 25/11] Le dossier des fiches est écrit une seule fois ici, au lieu de Path("kb") répété dans trois fonctions.
 DOSSIER_KB = Path("kb")
 
+MSG_REFUS = (
+    "Refusé par le collaborateur : rien n'a été écrit. "
+    "C'est une décision volontaire : ne repropose pas cette action."
+)
+
 OUTIL_CHERCHER = {
     "type": "function",
     "function": {
@@ -256,6 +261,14 @@ def repondre(question, llm=nom_section):
 
     return answer
 
+
+def demander_confirmation(texte):
+    print(texte)
+    print("Valides-tu la proposition d'écriture ? (o/n)")
+    reponse = input().strip().lower()
+    return reponse == "o"
+
+
 def repondre_avec_outil(question, llm=nom_section):
     model = config[llm]["model"]
     base_url = config[llm]["base_url"].format(**os.environ)
@@ -312,7 +325,7 @@ def repondre_avec_outil(question, llm=nom_section):
         messages.append(message)
 
         # Le modèle peut demander plusieurs outils d'un coup : on les traite un par un.
-        for appel in message.tool_calls:
+        for appel in message.tool_calls:     
             if appel.function.name == "chercher_dans_la_base":
                 arguments = json.loads(appel.function.arguments)
                 resultat = chercher_dans_la_base(arguments["sujet"])
@@ -320,26 +333,42 @@ def repondre_avec_outil(question, llm=nom_section):
                 messages.append({"role": "tool", "tool_call_id": appel.id, "content": resultat})
             elif appel.function.name == "creer_demande":
                 arguments = json.loads(appel.function.arguments)
-                cle_demande = creer_demande(arguments["resume"])
-                print(f"Tour {tour} - outil demandé : {appel.function.name}({arguments}) -> demande créée : {cle_demande}")
-                messages.append({"role": "tool", "tool_call_id": appel.id, "content": f"Demande créée : {cle_demande}"})
+                phrase = f"Création d'une demande : {arguments['resume']}"
+                if demander_confirmation(phrase):
+                    cle_demande = creer_demande(arguments["resume"])
+                    contenu = f"Demande créée : {cle_demande}"
+                    print(f"Tour {tour} - outil demandé : {appel.function.name}({arguments}) -> demande créée : {cle_demande}")
+                else:
+                    contenu = MSG_REFUS
+                    print(contenu)
+                messages.append({"role": "tool", "tool_call_id": appel.id, "content": contenu})
             elif appel.function.name == "ajouter_note_interne":
                 arguments = json.loads(appel.function.arguments)
                 if cle_demande is None:
                     contenu = "Aucune demande n'existe encore : appelle d'abord creer_demande"
                 else:
-                    ajouter_note_interne(cle_demande,arguments["texte"])
-                    contenu = f"Note interne ajoutée à la demande {cle_demande}" 
-                    print(f"Tour {tour} - outil demandé : {appel.function.name}({arguments}) -> note interne ajoutée à la demande {cle_demande}")
+                    phrase = f"Note interne : {arguments['texte']}"
+                    if demander_confirmation(phrase):
+                        ajouter_note_interne(cle_demande,arguments['texte'])
+                        contenu = f"Note interne ajoutée à la demande {cle_demande}" 
+                        print(f"Tour {tour} - outil demandé : {appel.function.name}({arguments}) -> note interne ajoutée à la demande {cle_demande}")
+                    else:
+                        contenu = MSG_REFUS                        
+                        print(contenu)
                 messages.append({"role": "tool", "tool_call_id": appel.id, "content": contenu})
             elif appel.function.name == "repondre_usager":
                 arguments = json.loads(appel.function.arguments)
                 if cle_demande is None:
                     contenu = "Aucune demande n'existe encore : appelle d'abord creer_demande"
                 else:
-                    repondre_usager(cle_demande, arguments["texte"])
-                    contenu = f"Réponse envoyée à l'usager pour la demande {cle_demande}"
-                    print(f"Tour {tour} - outil demandé : {appel.function.name}({arguments}) -> réponse envoyée à l'usager pour la demande {cle_demande}")
+                    phrase = f"Réponse à l'usager : {arguments['texte']}"
+                    if demander_confirmation(phrase):
+                        repondre_usager(cle_demande, arguments["texte"])
+                        contenu = f"Réponse envoyée à l'usager pour la demande {cle_demande}"
+                        print(f"Tour {tour} - outil demandé : {appel.function.name}({arguments}) -> réponse envoyée à l'usager pour la demande {cle_demande}")
+                    else:
+                        contenu = MSG_REFUS
+                        print(contenu)
                 messages.append({"role": "tool", "tool_call_id": appel.id, "content": contenu})
             else:
                 raise RuntimeError(f"Outil inconnu demandé par le modèle : {appel.function.name}")
