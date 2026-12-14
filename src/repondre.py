@@ -131,7 +131,7 @@ OUTIL_REPONSE_USAGER = {
     },
 }
 
-# [Claude 25/11] Deux lignes vides entre deux fonctions (PEP 8).
+
 def charger_base(dossier):
     # Liste des fichiers .md de kb/, triés par ordre alphabétique.
     fichiers = sorted(dossier.glob("*.md"))
@@ -166,17 +166,13 @@ def lister_ids(dossier):
     return liste
 
 
-# [Claude 25/11] Espace après la virgule entre deux paramètres (PEP 8).
 def trouver_sources(texte, ids):
     liste = []
-
     for identifiant in ids:
         if identifiant in texte:
             liste.append(identifiant)
-
     return liste
 
-#print(trouver_sources("D'après KB-04 et KB-10, il faut faire ça.", lister_ids(Path("kb"))))
 
 def chercher_dans_la_base(sujet):
     resultat  = ""
