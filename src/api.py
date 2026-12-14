@@ -17,6 +17,9 @@ agent_api_key = os.environ.get("AGENT_API_KEY")
 class Question(BaseModel):
     question: str
 
+class Reponse(BaseModel):
+    texte: str
+    sources: list[str]
 
 app = FastAPI()
 
@@ -31,7 +34,7 @@ def verifier_cle(api_key: str = Depends(lecteur_cle)):
 
 # Poste 3 (la route) : dependencies=[Depends(verifier_cle)] branche le contrôle du poste 2 sur la route.
 # Sans cette ligne, il ne serait jamais lancé et la route serait ouverte.
-@app.post("/ask", dependencies=[Depends(verifier_cle)])
+@app.post("/ask", dependencies=[Depends(verifier_cle)], response_model=Reponse)
 def ask(donnees: Question):
     answer = repondre(donnees.question)
     return answer
