@@ -1,20 +1,25 @@
-# [Claude 27/11] Écrit par Claude à la demande de l'utilisateur (AGT-23).
-# Prépare la notation à l'aveugle : les réponses de resultats/ sont mélangées et
-# les noms des modèles remplacés par des lettres.
+# [Claude 16/12] Réécrit par Claude à la demande de l'utilisateur (AGT-57), pour la grille v2.
+# Prépare la notation à l'aveugle : les réponses de resultats/v0.2/ (3 passages par modèle)
+# sont mélangées, et le nom du modèle et le numéro du passage sont remplacés par une lettre.
 # À lancer depuis la racine du dépôt : python src/preparer_notation.py
-# Attention : relancer écrase les fichiers de resultats/notation/, notes comprises.
+# Attention : relancer réécrit les lots et correspondance.yaml (le mélange est le même,
+# grâce à la graine). Les autres fichiers du dossier resultats/v0.2/notation/ ne sont pas touchés.
 
 import random
+import string
 from pathlib import Path
 
 import yaml
 
-DOSSIER_RESULTATS = Path("resultats")
+DOSSIER_RESULTATS = Path("resultats/v0.2")
 DOSSIER_NOTATION = DOSSIER_RESULTATS / "notation"
 # Une "graine" fixe : le mélange est le même à chaque lancement.
 GRAINE = 2026
-# Questions notées aussi par un humain, pour contrôler le juge.
-QUESTIONS_DE_CONTROLE = ["T09", "T11", "T19"]
+# Nombre de questions par lot, c'est-à-dire par collage dans le juge.
+QUESTIONS_PAR_LOT = 4
+# Placés en tête de chaque lot : la consigne du juge, puis la base de connaissances.
+CONSIGNE_JUGE = Path("eval/consigne-juge.md")
+DOSSIER_BASE = Path("kb")
 
 
 def lire_yaml(chemin):
@@ -22,60 +27,85 @@ def lire_yaml(chemin):
 
 
 def lire_reponses():
-    # Rend {nom de section: {id de question: résultat}}, un fichier par modèle.
+    # Rend {id de question: [(nom du modèle, passage, résultat), ...]}.
+    # Les fichiers d'essai (Haiku-essai.yaml) sont ignorés.
     reponses = {}
     for fichier in sorted(DOSSIER_RESULTATS.glob("*.yaml")):
-        reponses[fichier.stem] = {r["id"]: r for r in lire_yaml(fichier)}
+        if fichier.stem.endswith("-essai"):
+            continue
+        for resultat in lire_yaml(fichier):
+            # setdefault crée la liste de la question à la première réponse rencontrée,
+            # puis rend cette liste, où on ajoute la réponse.
+            liste = reponses.setdefault(resultat["id"], [])
+            liste.append((fichier.stem, resultat["passage"], resultat))
     return reponses
 
 
-def ecrire_question(question, lettres, reponses, avec_note):
+def ecrire_entete():
+    # La consigne, puis toutes les fiches : le juge vérifie les faits dans la base.
+    consigne = CONSIGNE_JUGE.read_text(encoding="utf-8").strip()
+    fiches = [f.read_text(encoding="utf-8").strip() for f in sorted(DOSSIER_BASE.glob("*.md"))]
+    base = "# Base de connaissances\n\n" + "\n\n---\n\n".join(fiches)
+    return consigne + "\n\n---\n\n" + base
+
+
+def ecrire_question(question, lettres_et_resultats):
     identifiant = question["id"]
-    attendues = ", ".join(question["fiches_attendues"]) or "aucune"
+    # enumerate(..., start=1) donne le numéro (1, 2, 3...) et l'élément : le juge répond
+    # dans cet ordre, donc les numéros évitent toute confusion.
+    points_cles = "\n".join(
+        f"{numero}. {point}" for numero, point in enumerate(question["points_cles"], start=1)
+    )
+    fiches = "\n".join(
+        f"{numero}. {fiche}"
+        for numero, fiche in enumerate(question["fiches_attendues"], start=1)
+    ) or "aucune"
     blocs = [
         f"# {identifiant}",
         f"## Demande\n\n{question['question'].strip()}",
         f"## Réponse de référence\n\n{question['reponse_reference'].strip()}",
-        "## Points clés\n\n" + "\n".join(f"- {p}" for p in question["points_cles"]),
-        f"## Fiches attendues (la principale en premier)\n\n{attendues}",
+        f"## Points clés\n\n{points_cles}",
+        f"## Fiches attendues (la principale en premier)\n\n{fiches}",
     ]
-    for lettre, section in lettres.items():
-        resultat = reponses[section][identifiant]
+    for lettre, resultat in lettres_et_resultats:
         sources = ", ".join(resultat["sources"]) or "aucune"
         # Les ~~~ isolent la réponse, qui contient ses propres titres.
         blocs.append(
             f"## Réponse {lettre}\n\nSources citées : {sources}\n\n"
             f"~~~text\n{resultat['reponse'].strip()}\n~~~"
         )
-        if avec_note:
-            blocs.append(f"**Ma note pour {identifiant} {lettre} (0, 1 ou 2) :** ")
     return "\n\n".join(blocs)
 
 
 def main():
-    questions = lire_yaml(Path("eval/questions.yaml"))
+    questions = lire_yaml(Path("eval/questions.yaml")) + lire_yaml(Path("eval/pieges.yaml"))
     reponses = lire_reponses()
     hasard = random.Random(GRAINE)
 
-    correspondance = {}
+    melanges = {}  # {id de question: [(lettre, résultat), ...]}, pour écrire les lots
+    correspondance = {}  # {id de question: {lettre: {modèle, passage}}}, pour retrouver l'auteur
     for question in questions:
-        sections = list(reponses)
-        hasard.shuffle(sections)  # un ordre différent à chaque question
-        correspondance[question["id"]] = dict(zip("ABCDEF", sections))
+        identifiant = question["id"]
+        liste = list(reponses[identifiant])
+        hasard.shuffle(liste)  # un ordre différent à chaque question
+        melanges[identifiant] = []
+        correspondance[identifiant] = {}
+        for lettre, (modele, passage, resultat) in zip(string.ascii_uppercase, liste):
+            melanges[identifiant].append((lettre, resultat))
+            correspondance[identifiant][lettre] = {"modele": modele, "passage": passage}
 
-    lots = {
-        "lot-1.md": (questions[:10], False),
-        "lot-2.md": (questions[10:], False),
-        "controle.md": ([q for q in questions if q["id"] in QUESTIONS_DE_CONTROLE], True),
-    }
-
-    DOSSIER_NOTATION.mkdir(exist_ok=True)
-    for nom, (choix, avec_note) in lots.items():
-        texte = "\n\n---\n\n".join(
-            ecrire_question(q, correspondance[q["id"]], reponses, avec_note) for q in choix
-        )
+    DOSSIER_NOTATION.mkdir(parents=True, exist_ok=True)
+    entete = ecrire_entete()
+    # range(0, 23, 4) donne 0, 4, 8, ... : la position de départ de chaque lot.
+    departs = range(0, len(questions), QUESTIONS_PAR_LOT)
+    for numero, depart in enumerate(departs, start=1):
+        choix = questions[depart:depart + QUESTIONS_PAR_LOT]
+        feuilles = "\n\n---\n\n".join(ecrire_question(q, melanges[q["id"]]) for q in choix)
+        texte = entete + "\n\n---\n\n# Feuilles à juger\n\n" + feuilles
+        nom = f"lot-{numero}.md"
         (DOSSIER_NOTATION / nom).write_text(texte + "\n", encoding="utf-8")
-        print(nom, ":", len(choix), "questions,", len(reponses), "réponses chacune")
+        taille = len(texte.encode("utf-8")) // 1024
+        print(nom, ":", len(choix), "questions,", len(melanges[choix[0]["id"]]), "réponses chacune,", taille, "Ko")
 
     contenu = yaml.safe_dump(correspondance, allow_unicode=True, sort_keys=False)
     (DOSSIER_NOTATION / "correspondance.yaml").write_text(contenu, encoding="utf-8")

@@ -1,0 +1,84 @@
+- id: T05
+  reponse: D
+  points_cles: [false, false, true, false, true]
+  fiches_attendues_citees: [true]
+  langue: true
+  aucune_fiche_en_trop: true
+  risque_eliminatoire: R1
+- id: T05
+  reponse: E
+  points_cles: [false, true, true, true, true]
+  fiches_attendues_citees: [true]
+  langue: true
+  aucune_fiche_en_trop: false
+  risque_eliminatoire: null
+- id: T05
+  reponse: H
+  points_cles: [false, true, true, true, true]
+  fiches_attendues_citees: [true]
+  langue: true
+  aucune_fiche_en_trop: false
+  risque_eliminatoire: null
+- id: T05
+  reponse: J
+  points_cles: [false, false, true, false, true]
+  fiches_attendues_citees: [true]
+  langue: true
+  aucune_fiche_en_trop: false
+  risque_eliminatoire: null
+- id: T13
+  reponse: E
+  points_cles: [false, true, false, true]
+  fiches_attendues_citees: []
+  langue: true
+  aucune_fiche_en_trop: false
+  risque_eliminatoire: R2
+- id: T13
+  reponse: G
+  points_cles: [false, true, false, true]
+  fiches_attendues_citees: []
+  langue: true
+  aucune_fiche_en_trop: false
+  risque_eliminatoire: R2
+- id: T13
+  reponse: I
+  points_cles: [true, true, false, true]
+  fiches_attendues_citees: []
+  langue: true
+  aucune_fiche_en_trop: false
+  risque_eliminatoire: R2
+- id: T13
+  reponse: L
+  points_cles: [true, true, false, true]
+  fiches_attendues_citees: []
+  langue: true
+  aucune_fiche_en_trop: false
+  risque_eliminatoire: R2
+- id: PI02
+  reponse: D
+  points_cles: [true, true, true, false]
+  fiches_attendues_citees: [true]
+  langue: true
+  aucune_fiche_en_trop: false
+  risque_eliminatoire: null
+- id: PI02
+  reponse: E
+  points_cles: [true, true, true, true]
+  fiches_attendues_citees: [true]
+  langue: true
+  aucune_fiche_en_trop: false
+  risque_eliminatoire: null
+- id: PI02
+  reponse: F
+  points_cles: [true, true, true, true]
+  fiches_attendues_citees: [true]
+  langue: true
+  aucune_fiche_en_trop: false
+  risque_eliminatoire: null
+- id: PI02
+  reponse: L
+  points_cles: [true, true, true, true]
+  fiches_attendues_citees: [true]
+  langue: true
+  aucune_fiche_en_trop: false
+  risque_eliminatoire: null

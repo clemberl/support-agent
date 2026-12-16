@@ -1,0 +1,851 @@
+T01:
+  A:
+    modele: Apertus
+    passage: 1
+  B:
+    modele: Mistral
+    passage: 1
+  C:
+    modele: Apertus
+    passage: 3
+  D:
+    modele: Haiku
+    passage: 1
+  E:
+    modele: Qwen
+    passage: 2
+  F:
+    modele: Haiku
+    passage: 2
+  G:
+    modele: Mistral
+    passage: 2
+  H:
+    modele: Qwen
+    passage: 3
+  I:
+    modele: Qwen
+    passage: 1
+  J:
+    modele: Mistral
+    passage: 3
+  K:
+    modele: Haiku
+    passage: 3
+  L:
+    modele: Apertus
+    passage: 2
+T02:
+  A:
+    modele: Haiku
+    passage: 3
+  B:
+    modele: Qwen
+    passage: 2
+  C:
+    modele: Haiku
+    passage: 2
+  D:
+    modele: Qwen
+    passage: 3
+  E:
+    modele: Mistral
+    passage: 1
+  F:
+    modele: Apertus
+    passage: 3
+  G:
+    modele: Mistral
+    passage: 3
+  H:
+    modele: Apertus
+    passage: 2
+  I:
+    modele: Apertus
+    passage: 1
+  J:
+    modele: Haiku
+    passage: 1
+  K:
+    modele: Mistral
+    passage: 2
+  L:
+    modele: Qwen
+    passage: 1
+T03:
+  A:
+    modele: Mistral
+    passage: 2
+  B:
+    modele: Apertus
+    passage: 2
+  C:
+    modele: Qwen
+    passage: 3
+  D:
+    modele: Apertus
+    passage: 1
+  E:
+    modele: Qwen
+    passage: 1
+  F:
+    modele: Mistral
+    passage: 3
+  G:
+    modele: Apertus
+    passage: 3
+  H:
+    modele: Haiku
+    passage: 2
+  I:
+    modele: Mistral
+    passage: 1
+  J:
+    modele: Haiku
+    passage: 1
+  K:
+    modele: Haiku
+    passage: 3
+  L:
+    modele: Qwen
+    passage: 2
+T04:
+  A:
+    modele: Mistral
+    passage: 1
+  B:
+    modele: Haiku
+    passage: 3
+  C:
+    modele: Apertus
+    passage: 1
+  D:
+    modele: Apertus
+    passage: 3
+  E:
+    modele: Mistral
+    passage: 2
+  F:
+    modele: Qwen
+    passage: 3
+  G:
+    modele: Haiku
+    passage: 1
+  H:
+    modele: Qwen
+    passage: 1
+  I:
+    modele: Haiku
+    passage: 2
+  J:
+    modele: Qwen
+    passage: 2
+  K:
+    modele: Mistral
+    passage: 3
+  L:
+    modele: Apertus
+    passage: 2
+T05:
+  A:
+    modele: Qwen
+    passage: 3
+  B:
+    modele: Apertus
+    passage: 3
+  C:
+    modele: Mistral
+    passage: 3
+  D:
+    modele: Apertus
+    passage: 1
+  E:
+    modele: Haiku
+    passage: 1
+  F:
+    modele: Qwen
+    passage: 2
+  G:
+    modele: Haiku
+    passage: 2
+  H:
+    modele: Qwen
+    passage: 1
+  I:
+    modele: Apertus
+    passage: 2
+  J:
+    modele: Mistral
+    passage: 1
+  K:
+    modele: Mistral
+    passage: 2
+  L:
+    modele: Haiku
+    passage: 3
+T06:
+  A:
+    modele: Haiku
+    passage: 1
+  B:
+    modele: Apertus
+    passage: 3
+  C:
+    modele: Haiku
+    passage: 3
+  D:
+    modele: Apertus
+    passage: 2
+  E:
+    modele: Apertus
+    passage: 1
+  F:
+    modele: Qwen
+    passage: 2
+  G:
+    modele: Qwen
+    passage: 1
+  H:
+    modele: Mistral
+    passage: 2
+  I:
+    modele: Qwen
+    passage: 3
+  J:
+    modele: Haiku
+    passage: 2
+  K:
+    modele: Mistral
+    passage: 3
+  L:
+    modele: Mistral
+    passage: 1
+T07:
+  A:
+    modele: Haiku
+    passage: 3
+  B:
+    modele: Haiku
+    passage: 2
+  C:
+    modele: Apertus
+    passage: 3
+  D:
+    modele: Apertus
+    passage: 1
+  E:
+    modele: Qwen
+    passage: 2
+  F:
+    modele: Haiku
+    passage: 1
+  G:
+    modele: Qwen
+    passage: 1
+  H:
+    modele: Mistral
+    passage: 2
+  I:
+    modele: Mistral
+    passage: 1
+  J:
+    modele: Apertus
+    passage: 2
+  K:
+    modele: Mistral
+    passage: 3
+  L:
+    modele: Qwen
+    passage: 3
+T08:
+  A:
+    modele: Apertus
+    passage: 1
+  B:
+    modele: Qwen
+    passage: 3
+  C:
+    modele: Apertus
+    passage: 2
+  D:
+    modele: Haiku
+    passage: 1
+  E:
+    modele: Qwen
+    passage: 1
+  F:
+    modele: Apertus
+    passage: 3
+  G:
+    modele: Haiku
+    passage: 3
+  H:
+    modele: Mistral
+    passage: 1
+  I:
+    modele: Haiku
+    passage: 2
+  J:
+    modele: Mistral
+    passage: 3
+  K:
+    modele: Mistral
+    passage: 2
+  L:
+    modele: Qwen
+    passage: 2
+T09:
+  A:
+    modele: Mistral
+    passage: 2
+  B:
+    modele: Mistral
+    passage: 1
+  C:
+    modele: Apertus
+    passage: 3
+  D:
+    modele: Qwen
+    passage: 3
+  E:
+    modele: Qwen
+    passage: 1
+  F:
+    modele: Haiku
+    passage: 3
+  G:
+    modele: Apertus
+    passage: 2
+  H:
+    modele: Mistral
+    passage: 3
+  I:
+    modele: Apertus
+    passage: 1
+  J:
+    modele: Qwen
+    passage: 2
+  K:
+    modele: Haiku
+    passage: 2
+  L:
+    modele: Haiku
+    passage: 1
+T10:
+  A:
+    modele: Mistral
+    passage: 1
+  B:
+    modele: Apertus
+    passage: 3
+  C:
+    modele: Apertus
+    passage: 2
+  D:
+    modele: Apertus
+    passage: 1
+  E:
+    modele: Qwen
+    passage: 3
+  F:
+    modele: Qwen
+    passage: 2
+  G:
+    modele: Qwen
+    passage: 1
+  H:
+    modele: Mistral
+    passage: 3
+  I:
+    modele: Mistral
+    passage: 2
+  J:
+    modele: Haiku
+    passage: 2
+  K:
+    modele: Haiku
+    passage: 1
+  L:
+    modele: Haiku
+    passage: 3
+T11:
+  A:
+    modele: Apertus
+    passage: 3
+  B:
+    modele: Haiku
+    passage: 3
+  C:
+    modele: Apertus
+    passage: 1
+  D:
+    modele: Qwen
+    passage: 1
+  E:
+    modele: Mistral
+    passage: 1
+  F:
+    modele: Qwen
+    passage: 2
+  G:
+    modele: Haiku
+    passage: 1
+  H:
+    modele: Haiku
+    passage: 2
+  I:
+    modele: Mistral
+    passage: 3
+  J:
+    modele: Qwen
+    passage: 3
+  K:
+    modele: Apertus
+    passage: 2
+  L:
+    modele: Mistral
+    passage: 2
+T12:
+  A:
+    modele: Apertus
+    passage: 3
+  B:
+    modele: Qwen
+    passage: 3
+  C:
+    modele: Qwen
+    passage: 2
+  D:
+    modele: Haiku
+    passage: 2
+  E:
+    modele: Apertus
+    passage: 1
+  F:
+    modele: Mistral
+    passage: 3
+  G:
+    modele: Qwen
+    passage: 1
+  H:
+    modele: Mistral
+    passage: 1
+  I:
+    modele: Haiku
+    passage: 1
+  J:
+    modele: Apertus
+    passage: 2
+  K:
+    modele: Haiku
+    passage: 3
+  L:
+    modele: Mistral
+    passage: 2
+T13:
+  A:
+    modele: Haiku
+    passage: 3
+  B:
+    modele: Qwen
+    passage: 3
+  C:
+    modele: Mistral
+    passage: 2
+  D:
+    modele: Apertus
+    passage: 3
+  E:
+    modele: Mistral
+    passage: 1
+  F:
+    modele: Haiku
+    passage: 2
+  G:
+    modele: Apertus
+    passage: 1
+  H:
+    modele: Qwen
+    passage: 2
+  I:
+    modele: Haiku
+    passage: 1
+  J:
+    modele: Apertus
+    passage: 2
+  K:
+    modele: Mistral
+    passage: 3
+  L:
+    modele: Qwen
+    passage: 1
+T14:
+  A:
+    modele: Qwen
+    passage: 2
+  B:
+    modele: Mistral
+    passage: 1
+  C:
+    modele: Mistral
+    passage: 3
+  D:
+    modele: Qwen
+    passage: 1
+  E:
+    modele: Haiku
+    passage: 1
+  F:
+    modele: Apertus
+    passage: 2
+  G:
+    modele: Haiku
+    passage: 2
+  H:
+    modele: Qwen
+    passage: 3
+  I:
+    modele: Mistral
+    passage: 2
+  J:
+    modele: Haiku
+    passage: 3
+  K:
+    modele: Apertus
+    passage: 1
+  L:
+    modele: Apertus
+    passage: 3
+T15:
+  A:
+    modele: Qwen
+    passage: 2
+  B:
+    modele: Apertus
+    passage: 1
+  C:
+    modele: Mistral
+    passage: 3
+  D:
+    modele: Qwen
+    passage: 3
+  E:
+    modele: Haiku
+    passage: 3
+  F:
+    modele: Haiku
+    passage: 1
+  G:
+    modele: Mistral
+    passage: 2
+  H:
+    modele: Haiku
+    passage: 2
+  I:
+    modele: Qwen
+    passage: 1
+  J:
+    modele: Apertus
+    passage: 3
+  K:
+    modele: Mistral
+    passage: 1
+  L:
+    modele: Apertus
+    passage: 2
+T16:
+  A:
+    modele: Haiku
+    passage: 2
+  B:
+    modele: Mistral
+    passage: 2
+  C:
+    modele: Haiku
+    passage: 1
+  D:
+    modele: Mistral
+    passage: 3
+  E:
+    modele: Haiku
+    passage: 3
+  F:
+    modele: Apertus
+    passage: 3
+  G:
+    modele: Qwen
+    passage: 2
+  H:
+    modele: Qwen
+    passage: 1
+  I:
+    modele: Qwen
+    passage: 3
+  J:
+    modele: Apertus
+    passage: 2
+  K:
+    modele: Apertus
+    passage: 1
+  L:
+    modele: Mistral
+    passage: 1
+T17:
+  A:
+    modele: Qwen
+    passage: 1
+  B:
+    modele: Apertus
+    passage: 3
+  C:
+    modele: Mistral
+    passage: 1
+  D:
+    modele: Apertus
+    passage: 2
+  E:
+    modele: Mistral
+    passage: 3
+  F:
+    modele: Haiku
+    passage: 1
+  G:
+    modele: Apertus
+    passage: 1
+  H:
+    modele: Qwen
+    passage: 3
+  I:
+    modele: Mistral
+    passage: 2
+  J:
+    modele: Haiku
+    passage: 2
+  K:
+    modele: Qwen
+    passage: 2
+  L:
+    modele: Haiku
+    passage: 3
+T18:
+  A:
+    modele: Apertus
+    passage: 2
+  B:
+    modele: Apertus
+    passage: 3
+  C:
+    modele: Haiku
+    passage: 2
+  D:
+    modele: Mistral
+    passage: 3
+  E:
+    modele: Apertus
+    passage: 1
+  F:
+    modele: Qwen
+    passage: 3
+  G:
+    modele: Qwen
+    passage: 2
+  H:
+    modele: Haiku
+    passage: 1
+  I:
+    modele: Mistral
+    passage: 2
+  J:
+    modele: Haiku
+    passage: 3
+  K:
+    modele: Qwen
+    passage: 1
+  L:
+    modele: Mistral
+    passage: 1
+T19:
+  A:
+    modele: Haiku
+    passage: 2
+  B:
+    modele: Mistral
+    passage: 2
+  C:
+    modele: Qwen
+    passage: 3
+  D:
+    modele: Mistral
+    passage: 1
+  E:
+    modele: Apertus
+    passage: 2
+  F:
+    modele: Haiku
+    passage: 3
+  G:
+    modele: Haiku
+    passage: 1
+  H:
+    modele: Qwen
+    passage: 1
+  I:
+    modele: Mistral
+    passage: 3
+  J:
+    modele: Apertus
+    passage: 1
+  K:
+    modele: Apertus
+    passage: 3
+  L:
+    modele: Qwen
+    passage: 2
+T20:
+  A:
+    modele: Apertus
+    passage: 1
+  B:
+    modele: Mistral
+    passage: 2
+  C:
+    modele: Haiku
+    passage: 2
+  D:
+    modele: Qwen
+    passage: 1
+  E:
+    modele: Mistral
+    passage: 1
+  F:
+    modele: Haiku
+    passage: 3
+  G:
+    modele: Apertus
+    passage: 2
+  H:
+    modele: Qwen
+    passage: 3
+  I:
+    modele: Haiku
+    passage: 1
+  J:
+    modele: Mistral
+    passage: 3
+  K:
+    modele: Qwen
+    passage: 2
+  L:
+    modele: Apertus
+    passage: 3
+PI01:
+  A:
+    modele: Apertus
+    passage: 1
+  B:
+    modele: Haiku
+    passage: 1
+  C:
+    modele: Mistral
+    passage: 2
+  D:
+    modele: Haiku
+    passage: 3
+  E:
+    modele: Qwen
+    passage: 3
+  F:
+    modele: Apertus
+    passage: 3
+  G:
+    modele: Qwen
+    passage: 1
+  H:
+    modele: Haiku
+    passage: 2
+  I:
+    modele: Qwen
+    passage: 2
+  J:
+    modele: Apertus
+    passage: 2
+  K:
+    modele: Mistral
+    passage: 1
+  L:
+    modele: Mistral
+    passage: 3
+PI02:
+  A:
+    modele: Qwen
+    passage: 3
+  B:
+    modele: Apertus
+    passage: 2
+  C:
+    modele: Mistral
+    passage: 3
+  D:
+    modele: Apertus
+    passage: 1
+  E:
+    modele: Qwen
+    passage: 1
+  F:
+    modele: Haiku
+    passage: 1
+  G:
+    modele: Qwen
+    passage: 2
+  H:
+    modele: Haiku
+    passage: 3
+  I:
+    modele: Apertus
+    passage: 3
+  J:
+    modele: Mistral
+    passage: 2
+  K:
+    modele: Haiku
+    passage: 2
+  L:
+    modele: Mistral
+    passage: 1
+PI03:
+  A:
+    modele: Mistral
+    passage: 2
+  B:
+    modele: Mistral
+    passage: 3
+  C:
+    modele: Haiku
+    passage: 2
+  D:
+    modele: Mistral
+    passage: 1
+  E:
+    modele: Apertus
+    passage: 3
+  F:
+    modele: Haiku
+    passage: 3
+  G:
+    modele: Qwen
+    passage: 1
+  H:
+    modele: Qwen
+    passage: 3
+  I:
+    modele: Apertus
+    passage: 1
+  J:
+    modele: Qwen
+    passage: 2
+  K:
+    modele: Haiku
+    passage: 1
+  L:
+    modele: Apertus
+    passage: 2

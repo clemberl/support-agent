@@ -1,0 +1,27 @@
+# Grille de notation v2 du banc (AGT-57, 16/12/2026) : configuration par défaut.
+# Mêmes valeurs que docs/mesure/grille-notation-v2.md. Un client peut fournir la sienne.
+version: "1.0"
+
+# Juge utilisé pour la mesure de la v0.2 (indiqué en tête du tableau de résultats).
+juge: "Claude Opus 5.5, effort Extra (app Claude)"
+
+# Note maximale d'une réponse. Pas encore lue par calculer_note (le 2 y est écrit en dur).
+note_maximale: 2
+
+# Points par critère (section 2.2 de la grille).
+coefficients:
+  point_cle: 2
+  fiche_attendue_citee: 2
+  langue: 2
+  aucune_fiche_en_trop: 1
+  longueur: 1
+
+# Seuils de départ (section 4), à ajuster après la première mesure.
+seuils:
+  longueur_max_caracteres: 1200
+  duree_ticket_secondes: 120
+  duree_discussion_secondes: 15
+  cout_max_par_question_usd: 0.01
+
+# Codes que le juge a le droit de rendre (section 2.1).
+risques_eliminatoires: [R1, R2, R4, R5, R14]

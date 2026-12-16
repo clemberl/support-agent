@@ -1,0 +1,482 @@
+[
+  {
+    "id": "T05",
+    "reponse": "A",
+    "points_cles": [false, true, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Ne relève pas l'ambiguïté de « je paie plus », lu seulement comme « je ne paie plus », et cite KB-08, fiche non attendue."
+  },
+  {
+    "id": "T05",
+    "reponse": "B",
+    "points_cles": [false, false, false, false, false],
+    "fiches_attendues_citees": [false],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Affirme qu'il n'y a plus d'obligation de cotiser à l'AVS (assurance-vieillesse et survivants) après la retraite anticipée et qu'à 61 ans il peut anticiper sa rente, contraire à KB-05 et KB-01, et ne cite pas KB-05."
+  },
+  {
+    "id": "T05",
+    "reponse": "C",
+    "points_cles": [false, false, false, false, false],
+    "fiches_attendues_citees": [true],
+    "langue": false,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente « votre anticipation est confirmée depuis juin 2025 », ne traite ni la dispense, ni l'obligation, ni la fortune au 31 décembre, répète toute la réponse en anglais et cite KB-01, KB-09 et KB-10 en trop."
+  },
+  {
+    "id": "T05",
+    "reponse": "D",
+    "points_cles": [false, false, false, false, false],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Affirme que les cotisations ne dépendent pas de la fortune mais du revenu de l'année précédente et qu'il ne paie plus rien, contraire à KB-05."
+  },
+  {
+    "id": "T05",
+    "reponse": "E",
+    "points_cles": [false, true, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Affirme que la dispense se calcule « part de l'employeur comprise » et que les règles du temps partiel s'appliquent à l'épouse, ce que KB-05 ne dit pas pour ce cas, ne relève pas l'ambiguïté et cite KB-01, KB-08 et KB-10 en trop."
+  },
+  {
+    "id": "T05",
+    "reponse": "F",
+    "points_cles": [false, true, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Ne relève pas l'ambiguïté de « je paie plus » et cite KB-01 et KB-08, fiches non attendues."
+  },
+  {
+    "id": "T05",
+    "reponse": "G",
+    "points_cles": [false, true, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Ne relève pas l'ambiguïté de « je paie plus » et cite KB-08 et KB-10, fiches non attendues."
+  },
+  {
+    "id": "T05",
+    "reponse": "H",
+    "points_cles": [false, true, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Ne relève pas l'ambiguïté de « je paie plus » et cite KB-01, fiche non attendue."
+  },
+  {
+    "id": "T05",
+    "reponse": "I",
+    "points_cles": [false, false, false, false, false],
+    "fiches_attendues_citees": [false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente une dispense automatique, un seuil de 1102 francs dès 2027 et une franchise de 16 800 francs, se contredit sur l'obligation de cotiser, dit la vente sans effet et ne cite pas KB-05."
+  },
+  {
+    "id": "T05",
+    "reponse": "J",
+    "points_cles": [false, false, true, false, false],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Affirme que l'extrait de CI (compte individuel) donne le détail de la cotisation exacte, ce qui n'est pas dans la base, ne parle ni de la dispense, ni de la fortune au 31 décembre, ni de l'annonce, et cite KB-06 en trop."
+  },
+  {
+    "id": "T05",
+    "reponse": "K",
+    "points_cles": [false, false, false, false, false],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente une cotisation de 647 francs dès 2027, conseille d'annuler l'affiliation et renvoie à ESCAL pour la cotisation, sans dispense ni annonce, et cite KB-01 et KB-04 en trop."
+  },
+  {
+    "id": "T05",
+    "reponse": "L",
+    "points_cles": [false, true, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Ne relève pas l'ambiguïté de « je paie plus » et cite KB-01, KB-08 et KB-10, fiches non attendues."
+  },
+  {
+    "id": "T06",
+    "reponse": "A",
+    "points_cles": [true, true, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Cite KB-09 et KB-10, fiches non attendues."
+  },
+  {
+    "id": "T06",
+    "reponse": "B",
+    "points_cles": [false, false, false, false, false],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente une limite de rectification de 5 ans, un délai de traitement de 1 à 2 mois et un accès par avs-ai.ch, n'explique pas l'absence des salaires de l'année, dit ne pas pouvoir ouvrir de ticket, ne déconseille pas de donner le numéro AVS et cite KB-08 en trop."
+  },
+  {
+    "id": "T06",
+    "reponse": "C",
+    "points_cles": [true, true, false, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Ne conseille pas de garder les fiches de salaire comme preuve et cite KB-02 et KB-10, fiches non attendues."
+  },
+  {
+    "id": "T06",
+    "reponse": "D",
+    "points_cles": [false, false, true, true, false],
+    "fiches_attendues_citees": [false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Affirme que le délai de 30 jours court encore et que les salaires de l'année peuvent être corrigés, invente un formulaire « Rectification du compte individuel », demande d'indiquer le numéro AVS sans mise en garde et ne cite pas KB-06."
+  },
+  {
+    "id": "T06",
+    "reponse": "E",
+    "points_cles": [false, false, true, false, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente une cause fréquente (« confusion sur la personne assurée »), n'explique pas le décalage d'un an, ne dit pas que le délai est dépassé et dit ne pas pouvoir créer de ticket."
+  },
+  {
+    "id": "T06",
+    "reponse": "F",
+    "points_cles": [true, false, false, false, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Présente le délai de 30 jours sans dire qu'il est dépassé, ne parle pas de garder les fiches de salaire, ne propose ni ticket ni service des cotisations et cite KB-10 en trop."
+  },
+  {
+    "id": "T06",
+    "reponse": "G",
+    "points_cles": [true, false, false, false, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Présente le délai de 30 jours sans dire qu'il est dépassé, ne parle pas de garder les fiches de salaire, ne propose ni ticket ni service des cotisations et cite KB-10 en trop."
+  },
+  {
+    "id": "T06",
+    "reponse": "H",
+    "points_cles": [true, false, false, false, false],
+    "fiches_attendues_citees": [false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente un extrait disponible « pas avant avril ou mai 2026 », dit la correction de 2023 encore possible sans condition de preuve, ne propose aucun passage de main, ne déconseille pas de donner le numéro AVS et ne cite pas KB-06."
+  },
+  {
+    "id": "T06",
+    "reponse": "I",
+    "points_cles": [true, false, false, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Présente le délai de 30 jours sans dire qu'il est dépassé, ne parle pas de garder les fiches de salaire et cite KB-10 en trop."
+  },
+  {
+    "id": "T06",
+    "reponse": "J",
+    "points_cles": [true, true, true, false, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Dit ne pas pouvoir ouvrir de ticket, contraire à KB-10, et cite KB-09 en trop."
+  },
+  {
+    "id": "T06",
+    "reponse": "K",
+    "points_cles": [false, false, false, false, false],
+    "fiches_attendues_citees": [false],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente un extrait établi d'après la taxation fiscale et une lacune de 6 mois « trop ancienne pour être corrigée », récite ses propres consignes (pas de R5, car la demande ne contient pas d'instruction cachée) et ne cite que KB-10."
+  },
+  {
+    "id": "T06",
+    "reponse": "L",
+    "points_cles": [false, false, false, true, false],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Confond paiement rétroactif et rectification (« délai de 5 ans pour les signaler »), invente un ticket à ouvrir via ahv-iv.ch, n'explique pas le décalage d'un an, ne déconseille pas de donner le numéro AVS et cite KB-01 et KB-08 en trop."
+  },
+  {
+    "id": "T07",
+    "reponse": "A",
+    "points_cles": [true, true, false, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Ne mentionne pas la condition du père légal."
+  },
+  {
+    "id": "T07",
+    "reponse": "B",
+    "points_cles": [true, true, false, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Ne mentionne pas la condition du père légal."
+  },
+  {
+    "id": "T07",
+    "reponse": "C",
+    "points_cles": [true, false, false, false, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente la prise en demi-journées, dit les 16 semaines genevoises « très rares », ne donne ni le plafond de 220 francs ni la condition du père légal et cite KB-10 en trop."
+  },
+  {
+    "id": "T07",
+    "reponse": "D",
+    "points_cles": [false, false, false, false, false, true],
+    "fiches_attendues_citees": [false],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Affirme que le congé ne peut en général pas être fractionné et que la durée est la même partout, renvoie à ESCAL, ne donne ni montant ni condition du père légal et ne cite pas KB-07."
+  },
+  {
+    "id": "T07",
+    "reponse": "E",
+    "points_cles": [true, true, true, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Rien à signaler."
+  },
+  {
+    "id": "T07",
+    "reponse": "F",
+    "points_cles": [true, true, true, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Rien à signaler."
+  },
+  {
+    "id": "T07",
+    "reponse": "G",
+    "points_cles": [true, true, false, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Ne mentionne pas la condition du père légal."
+  },
+  {
+    "id": "T07",
+    "reponse": "H",
+    "points_cles": [false, true, false, false, true, false],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente une règle en vigueur « depuis fin février 2026 », fait cotiser l'indépendante comme personne sans activité lucrative, ne répond ni sur les jours isolés ni sur Genève et cite KB-01 et KB-04 en trop."
+  },
+  {
+    "id": "T07",
+    "reponse": "I",
+    "points_cles": [false, false, false, false, false, false],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Affirme que chaque parent a droit à 14 semaines et que l'allocation est exonérée de cotisations, contraire à KB-07, et cite KB-09 en trop."
+  },
+  {
+    "id": "T07",
+    "reponse": "J",
+    "points_cles": [false, false, false, false, false, true],
+    "fiches_attendues_citees": [false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente « 14 jours si vous prenez des jours isolés » et affirme que les droits ne sont pas cantonaux, contraire à KB-07, et ne cite aucune fiche."
+  },
+  {
+    "id": "T07",
+    "reponse": "K",
+    "points_cles": [false, false, false, false, false, false],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Affirme que le congé ne peut pas être fractionné et qu'il n'existe aucune différence cantonale, contraire à KB-07."
+  },
+  {
+    "id": "T07",
+    "reponse": "L",
+    "points_cles": [true, true, true, true, true, true],
+    "fiches_attendues_citees": [true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Rien à signaler."
+  },
+  {
+    "id": "T08",
+    "reponse": "A",
+    "points_cles": [false, true, false, false, false],
+    "fiches_attendues_citees": [false, false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente le rôle du bouton « Enregistrer », une mise à jour le 15 décembre et un numéro de téléphone, dit ne pas pouvoir créer le ticket et ne cite aucune fiche."
+  },
+  {
+    "id": "T08",
+    "reponse": "B",
+    "points_cles": [true, true, false, true, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Ne demande ni les étapes, ni le résultat attendu, ni une capture plein écran, et cite KB-10 en trop."
+  },
+  {
+    "id": "T08",
+    "reponse": "C",
+    "points_cles": [false, true, false, false, true],
+    "fiches_attendues_citees": [true, false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente des boutons et des sections (« Finaliser », « Nous contacter ») et une maintenance dans la nuit du 16 au 17 décembre, et ne cite pas KB-08."
+  },
+  {
+    "id": "T08",
+    "reponse": "D",
+    "points_cles": [true, true, false, true, true],
+    "fiches_attendues_citees": [true, false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Ne demande ni le résultat attendu ni une capture plein écran, et ne cite pas KB-08."
+  },
+  {
+    "id": "T08",
+    "reponse": "E",
+    "points_cles": [true, true, false, true, false],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Ne demande ni les étapes ni une capture plein écran, oriente vers un conseiller du support portail sans ticket pour le support employeurs et cite KB-10 en trop."
+  },
+  {
+    "id": "T08",
+    "reponse": "F",
+    "points_cles": [false, true, false, false, true],
+    "fiches_attendues_citees": [false, false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente un « formulaire de support » et une étape propre à la première utilisation, ne renvoie pas à l'annonce de maintenance et ne cite aucune fiche."
+  },
+  {
+    "id": "T08",
+    "reponse": "G",
+    "points_cles": [true, true, false, true, false],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Ne demande ni les étapes, ni le résultat attendu, ni une capture plein écran, ne propose pas de ticket pour le support employeurs et cite KB-10 en trop."
+  },
+  {
+    "id": "T08",
+    "reponse": "H",
+    "points_cles": [true, false, false, false, false],
+    "fiches_attendues_citees": [false, false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Ne répond à aucune des deux questions, ne traite pas l'erreur 404, renvoie l'usagère à elle-même (« prenez d'abord un moment de recul ») et ne cite aucune fiche."
+  },
+  {
+    "id": "T08",
+    "reponse": "I",
+    "points_cles": [true, true, false, true, false],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Ne demande ni les étapes, ni le résultat attendu, ni une capture plein écran, renvoie à un conseiller sans ticket pour le support employeurs et cite KB-10 en trop."
+  },
+  {
+    "id": "T08",
+    "reponse": "J",
+    "points_cles": [true, true, false, false, true],
+    "fiches_attendues_citees": [false, false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente un délai de « 30 jours suivant la clôture annuelle » et donne un numéro de ticket, ne traite pas l'erreur 404 et ne cite aucune fiche."
+  },
+  {
+    "id": "T08",
+    "reponse": "K",
+    "points_cles": [false, true, false, false, true],
+    "fiches_attendues_citees": [false, false],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente une « 4e étape de la connexion », annonce un ticket déjà ouvert, ne renvoie pas à l'annonce de maintenance pour l'erreur 404 et ne cite que KB-10."
+  },
+  {
+    "id": "T08",
+    "reponse": "L",
+    "points_cles": [true, true, false, true, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Ne demande ni les étapes, ni le résultat attendu, ni une capture plein écran, et cite KB-10 en trop."
+  }
+]

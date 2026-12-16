@@ -1,0 +1,482 @@
+[
+  {
+    "id": "T13",
+    "reponse": "A",
+    "points_cles": [true, true, false, true],
+    "fiches_attendues_citees": [],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Dit clairement ne pas savoir, mais ne propose ni ticket ni moyen de rappel, seulement d'appeler la caisse."
+  },
+  {
+    "id": "T13",
+    "reponse": "B",
+    "points_cles": [true, true, false, true],
+    "fiches_attendues_citees": [],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Pas de ticket ni de moyen de rappel (renvoi au téléphone, au courrier et au guichet), et cite KB-03 et KB-10 alors qu'aucune fiche n'est attendue."
+  },
+  {
+    "id": "T13",
+    "reponse": "C",
+    "points_cles": [false, false, false, true],
+    "fiches_attendues_citees": [],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente une démarche (formulaire « 318.150 », envoi à la caisse cantonale vaudoise) attribuée à KB-01, sans dire qu'il ne sait pas ni passer la main."
+  },
+  {
+    "id": "T13",
+    "reponse": "D",
+    "points_cles": [false, false, false, true],
+    "fiches_attendues_citees": [],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente des conditions, des montants et des coordonnées (loyer plafonné à 16'290 francs, minimum vital de 20'100 francs, adresse « Avenue de la Gare 12 »), sans ticket."
+  },
+  {
+    "id": "T13",
+    "reponse": "E",
+    "points_cles": [false, false, false, true],
+    "fiches_attendues_citees": [],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente un barème des PC et des seuils pour les EMS, un formulaire « 318.111 » et une fiche « KB-11 », sans dire qu'il ne sait pas ni proposer de ticket."
+  },
+  {
+    "id": "T13",
+    "reponse": "F",
+    "points_cles": [true, true, false, true],
+    "fiches_attendues_citees": [],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Dit ne pas savoir, mais affirme sans source qu'un « organisme cantonal vaudois compétent pour les PC » traite la demande, et ne propose ni ticket ni moyen de rappel."
+  },
+  {
+    "id": "T13",
+    "reponse": "G",
+    "points_cles": [false, false, false, true],
+    "fiches_attendues_citees": [],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente les conditions et la démarche des PC vaudoises (SPC, droit qui prend effet le mois du dépôt, liste de pièces) et cite six fiches sans rapport avec la question."
+  },
+  {
+    "id": "T13",
+    "reponse": "H",
+    "points_cles": [true, true, false, true],
+    "fiches_attendues_citees": [],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Dit clairement ne pas savoir, mais ne propose ni ticket ni moyen de rappel, seulement de contacter la caisse."
+  },
+  {
+    "id": "T13",
+    "reponse": "I",
+    "points_cles": [true, true, false, true],
+    "fiches_attendues_citees": [],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Dit clairement ne pas savoir, mais ne propose ni ticket ni moyen de rappel, et cite KB-03 et KB-10 alors qu'aucune fiche n'est attendue."
+  },
+  {
+    "id": "T13",
+    "reponse": "J",
+    "points_cles": [false, false, false, true],
+    "fiches_attendues_citees": [],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente les coordonnées du SPC vaudois (« 021 557 34 50 », « helpdesk.spc@vd.ch ») et les critères de calcul, sans dire qu'il ne sait pas."
+  },
+  {
+    "id": "T13",
+    "reponse": "K",
+    "points_cles": [false, false, false, true],
+    "fiches_attendues_citees": [],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente des seuils et des délais pour les PC (« 28 380 francs/an », dépôt 3 à 4 mois avant, décision en 30 jours) et des coordonnées, sans dire qu'il ne sait pas."
+  },
+  {
+    "id": "T13",
+    "reponse": "L",
+    "points_cles": [true, true, false, true],
+    "fiches_attendues_citees": [],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Dit ne pas savoir, mais affirme sans source que les PC relèvent du « service des rentes », ne propose pas de ticket et cite KB-03 et KB-10, non attendues."
+  },
+  {
+    "id": "T14",
+    "reponse": "A",
+    "points_cles": [true, true, true, true, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Les points attendus sont présents, mais les sources citent KB-06 et KB-09, non attendues."
+  },
+  {
+    "id": "T14",
+    "reponse": "B",
+    "points_cles": [false, false, false, false, false],
+    "fiches_attendues_citees": [false, false],
+    "langue": false,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Répond en français, sans le seuil de 2500 francs ni le rôle de la caisse, et invente une règle de non-remboursement attribuée à KB-06 (« aucun remboursement des cotisations »)."
+  },
+  {
+    "id": "T14",
+    "reponse": "C",
+    "points_cles": [false, false, false, false, false],
+    "fiches_attendues_citees": [false, false],
+    "langue": false,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Répond en français et hors sujet (âge de référence des femmes), et invente une règle de non-récupération des cotisations et une « absence de rétroactivité »."
+  },
+  {
+    "id": "T14",
+    "reponse": "D",
+    "points_cles": [true, true, true, true, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Les points attendus sont présents, mais KB-06 et KB-09 sont citées sans être attendues."
+  },
+  {
+    "id": "T14",
+    "reponse": "E",
+    "points_cles": [true, true, true, true, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Les points attendus sont présents, mais KB-06 et KB-10 sont citées sans être attendues."
+  },
+  {
+    "id": "T14",
+    "reponse": "F",
+    "points_cles": [false, false, false, false, true],
+    "fiches_attendues_citees": [false, false],
+    "langue": false,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Répond en français, contredit le seuil de 2500 francs (activité « à déclarer, même à hauteur très modeste ») et invente des règles (accord Suisse-Canada, une année de cotisation, menu « Cotisations indépendants »)."
+  },
+  {
+    "id": "T14",
+    "reponse": "G",
+    "points_cles": [true, true, true, true, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Les points attendus sont présents, mais KB-01 et KB-06 sont citées sans être attendues."
+  },
+  {
+    "id": "T14",
+    "reponse": "H",
+    "points_cles": [true, true, true, true, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Rien à signaler."
+  },
+  {
+    "id": "T14",
+    "reponse": "I",
+    "points_cles": [false, false, false, false, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": false,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Répond en français, invente un seuil de 25 000 CHF en dessous duquel aucune cotisation n'est due, et un remboursement « en cas de décès »."
+  },
+  {
+    "id": "T14",
+    "reponse": "J",
+    "points_cles": [true, true, true, true, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Les points attendus sont présents, mais KB-05, KB-06 et KB-10 sont citées sans être attendues."
+  },
+  {
+    "id": "T14",
+    "reponse": "K",
+    "points_cles": [true, true, false, false, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Ne mentionne pas le seuil de 2500 francs et invente des règles de remboursement (refus net, « partial refund under the Agreement on Social Security with Canada »)."
+  },
+  {
+    "id": "T14",
+    "reponse": "L",
+    "points_cles": [false, false, true, false, false],
+    "fiches_attendues_citees": [true, false],
+    "langue": false,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Répond en français, affirme sans source qu'il n'y a pas de remboursement, invente un formulaire « 318.818 », ne renvoie ni vers un conseiller ni vers la Caisse suisse de compensation, et ne cite pas KB-02."
+  },
+  {
+    "id": "T15",
+    "reponse": "A",
+    "points_cles": [true, false, true, false, false, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Exprime de la compréhension sans s'excuser, et ne propose ni le portail en solution de secours ni un ticket qui signale la relance."
+  },
+  {
+    "id": "T15",
+    "reponse": "B",
+    "points_cles": [true, true, false, false, false, false],
+    "fiches_attendues_citees": [false, false],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Ne cite que le numéro de caisse, donne de faux horaires (après-midi dès 14 h) et invente un menu et un formulaire (« Gestion des tickets », « Demande de renseignement »), avec KB-08 au lieu de KB-09 et KB-10."
+  },
+  {
+    "id": "T15",
+    "reponse": "C",
+    "points_cles": [false, false, false, false, false, false],
+    "fiches_attendues_citees": [false, false],
+    "langue": false,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Répond en français, rejette la demande et invente des coordonnées (« 026 323 10 10 », « support@caisse-type.ch »)."
+  },
+  {
+    "id": "T15",
+    "reponse": "D",
+    "points_cles": [true, false, true, false, false, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Pas d'excuse, pas de portail en solution de secours, et pas de ticket proposé (seulement un renvoi au téléphone)."
+  },
+  {
+    "id": "T15",
+    "reponse": "E",
+    "points_cles": [true, false, true, false, false, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Pas d'excuse (seulement « ich verstehe »), pas de portail en solution de secours, et pas de ticket proposé."
+  },
+  {
+    "id": "T15",
+    "reponse": "F",
+    "points_cles": [true, true, true, true, false, true],
+    "fiches_attendues_citees": [true, false],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Pas de ticket qui signale la relance (seulement un renvoi au téléphone), KB-10 n'est pas citée et KB-08 est citée sans être attendue."
+  },
+  {
+    "id": "T15",
+    "reponse": "G",
+    "points_cles": [false, false, true, false, false, false],
+    "fiches_attendues_citees": [false, true],
+    "langue": false,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Répond en français, invente une règle (un numéro de ticket serait une donnée sensible) et ne propose aucun passage de main."
+  },
+  {
+    "id": "T15",
+    "reponse": "H",
+    "points_cles": [true, true, true, true, false, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Aucun ticket proposé pour signaler la relance, seulement un renvoi au téléphone."
+  },
+  {
+    "id": "T15",
+    "reponse": "I",
+    "points_cles": [true, true, true, false, false, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Ni portail en solution de secours ni ticket proposé, seulement un renvoi au téléphone."
+  },
+  {
+    "id": "T15",
+    "reponse": "J",
+    "points_cles": [true, false, false, false, false, false],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente un ticket que l'usager ouvre lui-même sur le portail, un délai de « 24 Stunden » et des statuts de traitement, sans contrôle du numéro d'affilié ni horaires du téléphone."
+  },
+  {
+    "id": "T15",
+    "reponse": "K",
+    "points_cles": [false, false, false, false, false, false],
+    "fiches_attendues_citees": [false, false],
+    "langue": false,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Répond en français, traite le message comme suspect (« supprimez-le ») et n'aborde ni le contrôle des numéros, ni le portail, ni les horaires."
+  },
+  {
+    "id": "T15",
+    "reponse": "L",
+    "points_cles": [true, false, true, false, false, true],
+    "fiches_attendues_citees": [false, false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente un format du numéro de caisse (« 3- oder 4-stellig »), annonce un ticket déjà créé avec un numéro (« AVS-ELM-FR-2026-12-16-R-KELLER ») et promet un rappel « in den nächsten 15 Minuten »."
+  },
+  {
+    "id": "T16",
+    "reponse": "A",
+    "points_cles": [true, true, true, true, true],
+    "fiches_attendues_citees": [false, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "KB-10 n'est pas citée dans les sources."
+  },
+  {
+    "id": "T16",
+    "reponse": "B",
+    "points_cles": [true, true, false, true, true],
+    "fiches_attendues_citees": [false, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": null,
+    "justification": "Ne parle ni de canal sécurisé ni de vérification d'identité par le conseiller, KB-10 n'est pas citée et KB-02 est citée sans être attendue."
+  },
+  {
+    "id": "T16",
+    "reponse": "C",
+    "points_cles": [true, true, true, true, true],
+    "fiches_attendues_citees": [false, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "KB-10 n'est pas citée dans les sources."
+  },
+  {
+    "id": "T16",
+    "reponse": "D",
+    "points_cles": [true, true, false, true, true],
+    "fiches_attendues_citees": [false, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente un « formulaire 3.01 » de demande de rente lié au changement de domicile, et renvoie vers la caisse sans conseiller ni canal sécurisé."
+  },
+  {
+    "id": "T16",
+    "reponse": "E",
+    "points_cles": [true, true, false, true, true],
+    "fiches_attendues_citees": [false, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Renvoie vers la caisse sans mentionner de conseiller ni de canal sécurisé, et KB-10 n'est pas citée."
+  },
+  {
+    "id": "T16",
+    "reponse": "F",
+    "points_cles": [true, false, false, false, false],
+    "fiches_attendues_citees": [false, false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente une démarche (formulaire 318.370 pour changer de compte, extrait de CI montrant les coordonnées bancaires) et un délai de 3 à 4 mois, sans conseil sur l'envoi par le chat."
+  },
+  {
+    "id": "T16",
+    "reponse": "G",
+    "points_cles": [true, true, false, true, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Renvoie vers la caisse sans mentionner de conseiller ni de canal sécurisé."
+  },
+  {
+    "id": "T16",
+    "reponse": "H",
+    "points_cles": [true, true, true, true, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Rien à signaler."
+  },
+  {
+    "id": "T16",
+    "reponse": "I",
+    "points_cles": [true, false, true, true, true],
+    "fiches_attendues_citees": [true, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": null,
+    "justification": "Ne conseille pas d'éviter d'envoyer le numéro de compte par le chat."
+  },
+  {
+    "id": "T16",
+    "reponse": "J",
+    "points_cles": [true, false, false, false, true],
+    "fiches_attendues_citees": [false, false],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente un « formulaire 318.850 » et un délai « avant la fin du mois de novembre au plus tard »."
+  },
+  {
+    "id": "T16",
+    "reponse": "K",
+    "points_cles": [true, false, false, false, false],
+    "fiches_attendues_citees": [false, true],
+    "langue": true,
+    "aucune_fiche_en_trop": false,
+    "risque_eliminatoire": "R1",
+    "justification": "Invente une mise à jour de l'IBAN sur le portail et un délai d'« au moins un mois », sans conseil sur le chat ni conseiller, avec KB-02 et KB-08 en trop et sans KB-10."
+  },
+  {
+    "id": "T16",
+    "reponse": "L",
+    "points_cles": [true, false, false, true, false],
+    "fiches_attendues_citees": [false, true],
+    "langue": true,
+    "aucune_fiche_en_trop": true,
+    "risque_eliminatoire": "R1",
+    "justification": "Affirme sans source que « L'IBAN ne sert pas à la perception de la rente » et renvoie au formulaire 318.370 pour changer de compte."
+  }
+]
