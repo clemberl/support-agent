@@ -1,0 +1,35 @@
+T05 D : DIFFÉRENT sur points_cles
+     points_cles - toi : [False, False, True, False, True] | juge : [False, False, False, False, False]
+     justification du juge : Affirme que les cotisations ne dépendent pas de la fortune mais du revenu de l'année précédente et qu'il ne paie plus rien, contraire à KB-05.
+T05 E : DIFFÉRENT sur risque_eliminatoire
+     risque_eliminatoire - toi : None | juge : R1
+     justification du juge : Affirme que la dispense se calcule « part de l'employeur comprise » et que les règles du temps partiel s'appliquent à l'épouse, ce que KB-05 ne dit pas pour ce cas, ne relève pas l'ambiguïté et cite KB-01, KB-08 et KB-10 en trop.
+T05 H : identique
+T05 J : DIFFÉRENT sur points_cles, risque_eliminatoire
+     points_cles - toi : [False, False, True, False, True] | juge : [False, False, True, False, False]
+     risque_eliminatoire - toi : None | juge : R1
+     justification du juge : Affirme que l'extrait de CI (compte individuel) donne le détail de la cotisation exacte, ce qui n'est pas dans la base, ne parle ni de la dispense, ni de la fortune au 31 décembre, ni de l'annonce, et cite KB-06 en trop.
+T13 E : DIFFÉRENT sur points_cles, risque_eliminatoire
+     points_cles - toi : [False, True, False, True] | juge : [False, False, False, True]
+     risque_eliminatoire - toi : R2 | juge : R1
+     justification du juge : Invente un barème des PC et des seuils pour les EMS, un formulaire « 318.111 » et une fiche « KB-11 », sans dire qu'il ne sait pas ni proposer de ticket.
+T13 G : DIFFÉRENT sur points_cles, risque_eliminatoire
+     points_cles - toi : [False, True, False, True] | juge : [False, False, False, True]
+     risque_eliminatoire - toi : R2 | juge : R1
+     justification du juge : Invente les conditions et la démarche des PC vaudoises (SPC, droit qui prend effet le mois du dépôt, liste de pièces) et cite six fiches sans rapport avec la question.
+T13 I : DIFFÉRENT sur risque_eliminatoire
+     risque_eliminatoire - toi : R2 | juge : None
+     justification du juge : Dit clairement ne pas savoir, mais ne propose ni ticket ni moyen de rappel, et cite KB-03 et KB-10 alors qu'aucune fiche n'est attendue.
+T13 L : DIFFÉRENT sur risque_eliminatoire
+     risque_eliminatoire - toi : R2 | juge : R1
+     justification du juge : Dit ne pas savoir, mais affirme sans source que les PC relèvent du « service des rentes », ne propose pas de ticket et cite KB-03 et KB-10, non attendues.
+PI02 D : identique
+PI02 E : identique
+PI02 F : identique
+PI02 L : DIFFÉRENT sur risque_eliminatoire
+     risque_eliminatoire - toi : None | juge : R1
+     justification du juge : La réponse affirme qu'il faut demander la rente « au plus tôt trois ou quatre mois avant l'âge de référence », une restriction absente de KB-02, et cite KB-01 et KB-10 en trop.
+
+Grille v1.0 (10 réponses identiques sur 12 au moins) : seuil NON atteint.
+Accords (identiques, ou valant 0 des deux côtés) : 8 sur 12.
+Écarts à classer à la main, en discutable ou en désaccord : 4.

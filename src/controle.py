@@ -1,6 +1,8 @@
 # [Claude 16/12] Écrit par Claude à la demande de l'utilisateur (AGT-57).
 # Contrôle humain du juge (grille v2, section 6) : l'auteur juge lui-même 12 réponses,
-# puis on compare ses réponses à celles du juge. Seuil : 10 réponses identiques sur 12.
+# puis on compare ses réponses à celles du juge. Seuil de la grille v1.0 : 10 réponses
+# identiques sur 12. Le script compte aussi les accords (identiques, ou 0 des deux côtés) ;
+# classer les écarts restants en discutable ou en désaccord se fait à la main.
 # À lancer depuis la racine du dépôt :
 #   python src/controle.py preparer   écrit la feuille à lire et le fichier à remplir
 #   python src/controle.py feuille    réécrit seulement la feuille (ne touche pas à ta saisie)
@@ -162,15 +164,18 @@ def comparer():
     risques_permis = lire_yaml(Path("eval/grille.yaml"))["risques_eliminatoires"]
 
     identiques = 0
-    meme_risque = 0
+    accords = 0
     for saisie in saisies:
         juge = juges[(saisie["id"], saisie["reponse"])]
         verifier_saisie(saisie, juge, risques_permis)
         nom = f"{saisie['id']} {saisie['reponse']}"
         # Un champ est « différent » si ta valeur n'est pas celle du juge.
         differences = [champ for champ in CHAMPS if saisie[champ] != juge[champ]]
-        if saisie["risque_eliminatoire"] == juge["risque_eliminatoire"]:
-            meme_risque += 1
+        # Accord : réponses identiques, ou valant 0 des deux côtés (l'auteur et le juge
+        # retiennent chacun un risque éliminatoire, même si ce n'est pas le même).
+        zero_des_deux = saisie["risque_eliminatoire"] is not None and juge["risque_eliminatoire"] is not None
+        if not differences or zero_des_deux:
+            accords += 1
         if not differences:
             identiques += 1
             print(nom, ": identique")
@@ -183,8 +188,9 @@ def comparer():
     total = len(saisies)
     verdict = "seuil atteint" if identiques >= SEUIL else "seuil NON atteint"
     print()
-    print(f"{identiques} réponses identiques sur {total} (seuil : {SEUIL}) : {verdict}.")
-    print(f"Même risque éliminatoire (ou aucun) : {meme_risque} sur {total}.")
+    print(f"Grille v1.0 ({SEUIL} réponses identiques sur {total} au moins) : {verdict}.")
+    print(f"Accords (identiques, ou valant 0 des deux côtés) : {accords} sur {total}.")
+    print(f"Écarts à classer à la main, en discutable ou en désaccord : {total - accords}.")
 
 
 if __name__ == "__main__":
