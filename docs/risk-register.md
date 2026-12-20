@@ -3,6 +3,8 @@
 Agent de support pour une caisse de compensation type. Version 1 du registre, 28/11/2026.
 Revu à chaque version, et dès qu'une nouvelle fonction arrive (par exemple les tickets en v0.2).
 
+> **État en v0.2 (20/12/2026) :** l'agent écrit désormais dans l'outil de tickets après confirmation humaine et passe la main (R2, R14), `POST /ask` demande une clé (R12) et les données de format connu sont masquées (R4). Le détail des risques ci-dessous n'a pas encore été revu.
+
 ## Comment lire ce registre
 
 Chaque risque contient :
